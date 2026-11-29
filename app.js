@@ -200,7 +200,7 @@
     const fuentes = [...new Set(OFFERS.map(o => o.source))].sort();
     $app.innerHTML = `
       <div class="page-head">
-        <div><h1>${profile?.nombre ? `Hola ${esc(profile.nombre)}, ` : ""}tus ofertas</h1>
+        <div><h1>${profile?.nombre ? `Hola ${esc(profile.nombre)}, tus ofertas` : "Tus ofertas"}</h1>
           <p class="muted" id="count" style="margin:4px 0 0"></p></div>
         <div style="display:flex;gap:8px;min-width:min(100%,420px)">
           <input id="q" type="search" placeholder="Buscar cargo, empresa o comuna" value="${esc(ui.q)}">
