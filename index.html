@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Primer Paso · Tu primer trabajo, sin buscar en 25 portales</title>
+  <meta name="description" content="Primer Paso reúne ofertas junior y para recién egresados de más de 25 fuentes en Chile y te ayuda a seguir tus postulaciones.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#/" class="brand"><span class="logo">▲</span> Primer Paso</a>
+    <nav>
+      <a href="#/ofertas" data-nav="ofertas">Ofertas</a>
+      <a href="#/postulaciones" data-nav="postulaciones">Mis postulaciones <span id="nav-count" class="pill" hidden></span></a>
+      <a href="#/perfil" data-nav="perfil" class="btn btn-sm">Mi perfil</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <span>Primer Paso · prototipo de proyecto estudiantil · ofertas reales recopiladas por Job Radar</span>
+    <span>Solo se muestran datos públicos de los avisos; postulas siempre en el sitio original. Tu perfil y postulaciones quedan solo en tu navegador.</span>
+  </footer>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="data/offers.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
