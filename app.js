@@ -83,7 +83,8 @@
   }
   store.set("apps", apps);
 
-  let ui = { q: "", regiones: null, areas: null, fuente: "", sort: "recientes", shown: 20, showDiscarded: false };
+  let ui = { q: "", regiones: null, areas: null, fuente: "", sort: "recientes", shown: 20,
+             showDiscarded: false, appTab: "abiertas" };
 
   // ------------------------------------------------------------------ utilidades
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -512,8 +513,9 @@
 
   function column(status, entries) {
     const s = statusInfo(status);
+    const body = status === "descartado" ? entries.map(discardCard).join("") : entries.map(boardCard).join("");
     return `<div class="col"><h4><span>${s.icon} ${s.label}</span><span class="muted">${entries.length}</span></h4>
-      ${entries.map(boardCard).join("") || `<p class="col-empty muted">Sin postulaciones</p>`}
+      ${body || `<p class="col-empty muted">Sin postulaciones</p>`}
     </div>`;
   }
 
@@ -560,6 +562,12 @@
       const rejected = entries.filter(e => e.status === "rechazado");
       const discarded = entries.filter(e => e.status === "descartado");
       const silent = active.filter(e => e.status === "postulado" && e.appliedAt && daysSince(e.appliedAt) >= FOLLOW_UP_DAYS);
+      const abiertas = active.filter(e => PIPELINE.includes(e.status));
+      const cerradas = entries.filter(e => ARCHIVED.includes(e.status));
+      const tab = ui.appTab;
+      const tabColumns = tab === "abiertas" ? PIPELINE : tab === "cerradas" ? ARCHIVED : [...PIPELINE, ...ARCHIVED];
+      const tabCount = tab === "abiertas" ? abiertas.length : tab === "cerradas" ? cerradas.length : entries.length;
+      const tabTitle = tab === "abiertas" ? "📂 Abiertas" : tab === "cerradas" ? "📁 Cerradas" : "📋 Todas las postulaciones";
 
       $app.innerHTML = `
         <div class="page-head">
@@ -608,23 +616,18 @@
           </div>
 
           <section class="panel pipeline-panel">
-            <h2>Tablero</h2>
-            <div class="board">
-              ${PIPELINE.map(s => column(s, entries.filter(e => e.status === s))).join("")}
+            <div class="panel-head">
+              <h2>${tabTitle}</h2>
+              <span class="muted">${plural(tabCount, "postulación", "postulaciones")}</span>
             </div>
-          </section>
-
-          <section class="panel">
-            <h2>Cerradas</h2>
-            <div class="archived">
-              <div class="archived-col">
-                <h3>❌ Rechazadas <span class="muted">${rejected.length}</span></h3>
-                ${rejected.map(boardCard).join("") || `<p class="muted">Todavía no tienes rechazos registrados.</p>`}
-              </div>
-              <div class="archived-col">
-                <h3>🙈 Descartadas <span class="muted">${discarded.length}</span></h3>
-                ${discarded.map(discardCard).join("") || `<p class="muted">No has descartado ofertas.</p>`}
-              </div>
+            <div class="tabs" role="tablist">
+              ${[["abiertas", "Abiertas", abiertas.length], ["todas", "Todas", entries.length],
+                 ["cerradas", "Cerradas", cerradas.length]].map(([id, label, n]) => `
+                <button class="tab ${tab === id ? "active" : ""}" data-tab="${id}" role="tab"
+                  aria-selected="${tab === id}">${label} <span>${n}</span></button>`).join("")}
+            </div>
+            <div class="board" style="grid-template-columns:repeat(${tabColumns.length},minmax(210px,1fr))">
+              ${tabColumns.map(s => column(s, entries.filter(e => e.status === s))).join("")}
             </div>
           </section>
 
@@ -640,6 +643,10 @@
           </div>
         `}`;
 
+      $app.querySelectorAll("[data-tab]").forEach(btn => btn.addEventListener("click", e => {
+        ui.appTab = e.target.closest("[data-tab]").dataset.tab;
+        paint();
+      }));
       $app.querySelectorAll("[data-status]").forEach(sel => sel.addEventListener("change", e => {
         const id = e.target.dataset.status;
         setStatus(id, e.target.value, byId(id));
