@@ -1,6 +1,22 @@
 window.OFFERS = [
  {
   "id": 1,
+  "title": "Ingeniero Comercial Junior (Recién egresados o poca ...",
+  "company": "",
+  "location": "",
+  "region": "Sin indicar",
+  "area": "Comercial",
+  "source": "Indeed",
+  "seniority": "junior",
+  "years": 0,
+  "deadline": "",
+  "date": "2026-12-08",
+  "match": 99,
+  "excerpt": "¡Ing. Comercial Junior para cargo de Asistente Comercial | Planta de Producción Productos Químicos. ¿Eres recién egresado/titulado de Ingeniería Comercial y",
+  "url": "https://cl.indeed.com/viewjob?jk=f3faeb5803fd94d7"
+ },
+ {
+  "id": 2,
   "title": "Analista de Administración, Finanzas",
   "company": "",
   "location": "Santiago, Chile",
@@ -16,7 +32,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/empleoschileve_empleochile-ofertalaboral-finanzas-activity-7535385148066951168-SP-A"
  },
  {
-  "id": 2,
+  "id": 3,
   "title": "Analista de Administración, Finanzas y Control de Proyectos",
   "company": "",
   "location": "",
@@ -32,7 +48,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/ra%C3%BAl-alexander-or%C3%B3stegui-z%C3%BA%C3%B1iga-015b85181_ofertalaboral-administraci%C3%B3n-finanzas-activity-7533640593235763200-Yg__"
  },
  {
-  "id": 3,
+  "id": 4,
   "title": "Analista de sostenibilidad en Confidencial - Santiago",
   "company": "",
   "location": "Santiago",
@@ -48,7 +64,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/analista-de-sostenibilidad-at-money-inc-4497682976"
  },
  {
-  "id": 4,
+  "id": 5,
   "title": "Asistente de Reclutamiento y Selección, Apoyo 1 mes",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -62,22 +78,6 @@ window.OFFERS = [
   "match": 54,
   "excerpt": "Presencial/Teletrabajo Importante empresa del sector - Santiago - Ñuñoa, R.Metropolitana Ocultaste esta oferta, pulsa Rec…",
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-reclutamiento-y-seleccion-apoyo-1-mes-presencialteletrabajo-en-santiago-nunoa-1E2E76B549ADC3E361373E686DCF3405"
- },
- {
-  "id": 5,
-  "title": "Ingeniero Comercial Junior (Recién egresados o poca ...",
-  "company": "",
-  "location": "",
-  "region": "Sin indicar",
-  "area": "Comercial",
-  "source": "Indeed",
-  "seniority": "junior",
-  "years": 0,
-  "deadline": "",
-  "date": "2026-12-08",
-  "match": 99,
-  "excerpt": "Ingeniero Comercial Junior (Recién egresados o poca experiencia) ¿Eres recién egresado/titulado de Ingeniería Comercial y buscas experiencia",
-  "url": "https://cl.indeed.com/viewjob?jk=f3faeb5803fd94d7&from=vjs&tk=1k992n6aeghbk801&viewtype=embedded&xkcb=SoC567M2bpNTFtSNwB0IbzkdCdPP&continueUrl=%2Fjobs%3Fq%3Degresado%2Bingenier%25C3%25ADa%2Bcomercial"
  },
  {
   "id": 6,
