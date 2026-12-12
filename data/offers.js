@@ -3601,54 +3601,6 @@ window.OFFERS = [
  },
  {
   "id": 226,
-  "title": "Analista Presupuestario (cod.1526)",
-  "company": "Dirección de Contabilidad y Finanzas / Dirección de Contabilidad y Finanzas, Región del Libertador General Bernardo O'Hi",
-  "location": "Rancagua, Región del Libertador General Bernardo O'Higgins",
-  "region": "O'Higgins",
-  "area": "Otras",
-  "source": "Empleos Públicos",
-  "seniority": "junior",
-  "years": 0,
-  "deadline": "2026-12-11",
-  "date": "2026-12-05",
-  "match": 99,
-  "excerpt": "Vacantes/Requisitos Condiciones Detalle de renta: Mes normal Mes con bonos Mes promedio $ 1.275.277 .- $ 2.139.532 .- $1 .563.362 .- * Los montos de renta informados en las presentes bases se encuentran expresados en val…",
-  "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145453&c=0&j=0&tipo=convpostularavisoTrabajo"
- },
- {
-  "id": 227,
-  "title": "CÓD. 26082 Auxiliar de Apoyo Servicio Clínico Obstetricia y Ginecología, CR de la Mujer y RN , Subdirección de Gestión Asistencial (Jda. 2x2)",
-  "company": "Servicio de Salud Metropolitano Sur Oriente / Hospital Padre Alberto Hurtado",
-  "location": "San Ramón, Región Metropolitana de Santiago",
-  "region": "RM",
-  "area": "Control de Gestión",
-  "source": "Empleos Públicos",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "2026-12-11",
-  "date": "2026-12-05",
-  "match": 61,
-  "excerpt": "Vacantes/Requisitos Condiciones Nombre del Cargo: Auxiliar de Apoyo. Renta Bruta Mensual: $552.685 Grado: 23 de la E.U.S. Calidad contractual: Contrata. Quien resulte seleccionado ingresará por un periodo a prueba de 6 m…",
-  "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145422&c=0&j=0&tipo=convpostularavisoTrabajo"
- },
- {
-  "id": 228,
-  "title": "Profesional De Control De Gestión",
-  "company": "Servicio de Salud Metropolitano Oriente / Hospital Santiago Oriente Dr. Luis Tisné Brousse",
-  "location": "Peñalolén, Región Metropolitana de Santiago",
-  "region": "RM",
-  "area": "Control de Gestión",
-  "source": "Empleos Públicos",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "2026-12-11",
-  "date": "2026-12-05",
-  "match": 61,
-  "excerpt": "Vacantes/Requisitos Condiciones La renta asociada corresponde al estamento Profesional Grado 12° EUS equivalente a una remuneración bruta mensual de $1.944.208, la cual no incluye bonos asociados al cumplimiento de metas…",
-  "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145263&c=0&j=0&tipo=convpostularavisoTrabajo"
- },
- {
-  "id": 229,
   "title": "Analista de Planificación y Análisis Financiero",
   "company": "Falabella",
   "location": "Las Condes, Metropolitana de Santiago, CL",
@@ -3664,7 +3616,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6158385-analista-de-planificacion-y-analisis-financiero"
  },
  {
-  "id": 230,
+  "id": 227,
   "title": "Analista de Custodia/ Importante AFP / Las Condes",
   "company": "Esencial Consultores SPA",
   "location": "R.Metropolitana, Santiago - Las condes, Chile",
@@ -3680,7 +3632,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-custodia-importante-afp-las-condes-en-santiago-las-condes-7EFDAF33DC0F865861373E686DCF3405"
  },
  {
-  "id": 231,
+  "id": 228,
   "title": "Ingeniero(a) de Datos - Las Condes",
   "company": "huntingpersonas",
   "location": "Santiago, RM, CL",
@@ -3696,7 +3648,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-de-datos-las-condes-3943361"
  },
  {
-  "id": 232,
+  "id": 229,
   "title": "Ingeniero(a) en Recursos Humanos - noviembre 2026",
   "company": "",
   "location": "",
@@ -3712,7 +3664,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/ingenieroa-en-recursos-humanos-asesoria-administrativa-y-legal-spa-1118682484.html"
  },
  {
-  "id": 233,
+  "id": 230,
   "title": "Ingeniero de ventas – UPS y soluciones de energía crítica",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -3728,7 +3680,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/ingeniero-de-ventas-%E2%80%93-ups-y-soluciones-de-energ%C3%ADa-cr%C3%ADtica-at-nexvia-smart-hunting-4495739130"
  },
  {
-  "id": 234,
+  "id": 231,
   "title": "Analista de Clientes Marketplace",
   "company": "",
   "location": "Santiago",
@@ -3744,7 +3696,7 @@ window.OFFERS = [
   "url": "https://www.getonbrd.com/jobs/servicio-cliente/analista-de-clientes-marketplace-bc-tecnologia-santiago"
  },
  {
-  "id": 235,
+  "id": 232,
   "title": "Analista Contable",
   "company": "",
   "location": "Santiago",
@@ -3760,7 +3712,7 @@ window.OFFERS = [
   "url": "https://www.getonbrd.com/empleos/operaciones-management/analista-contable-ps-grupo-hunting-santiago"
  },
  {
-  "id": 236,
+  "id": 233,
   "title": "Administrativo/a Junior reemplazo",
   "company": "Empresas Rayú Ltda.",
   "location": "R.Metropolitana, Santiago - Las condes, Chile",
@@ -3776,7 +3728,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa junior-reemplazo-en-santiago-las-condes-E1C3AD2E4F488A3961373E686DCF3405"
  },
  {
-  "id": 237,
+  "id": 234,
   "title": "Administrativo Jr. gestión documental/Maipú/$600.000 pesos + colación - Lunes a viernes 08:00 a 18:00",
   "company": "Manpower Chile",
   "location": "R.Metropolitana, Santiago - Maipú, Chile",
@@ -3792,7 +3744,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativo-jr-gestion-documentalmaipu600000-pesos-colacion-lunes-a-viernes-0800-a-1800-en-santiago-maipu-07F7630E0FBF505B61373E686DCF3405"
  },
  {
-  "id": 238,
+  "id": 235,
   "title": "Asistente administrativo",
   "company": "KANTAR IBOPE MEDIA CHILE",
   "location": "R.Metropolitana, Santiago - Las condes, Chile",
@@ -3808,7 +3760,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-en-santiago-las-condes-457D57309373D91061373E686DCF3405"
  },
  {
-  "id": 239,
+  "id": 236,
   "title": "Analista de Inventario Junior, Pudahuel Solo Mujeres - $685.000",
   "company": "Grupo Norte Chile",
   "location": "R.Metropolitana, Santiago - Maipú, Chile",
@@ -3824,7 +3776,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-inventario-junior-pudahuel-solo-mujeres-685000-en-santiago-maipu-F310C61A1F8037A761373E686DCF3405"
  },
  {
-  "id": 240,
+  "id": 237,
   "title": "Analista control de gestión jr (reemplazo pre y post natal)",
   "company": "Michael Page",
   "location": "Santiago Centro.",
@@ -3840,7 +3792,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-control-de-gestion-jr-reemplazo-pre-y-post-natal-en-santiago-centro-DAD048994DE7285E61373E686DCF3405"
  },
  {
-  "id": 241,
+  "id": 238,
   "title": "Administrativo Sucursal",
   "company": "Agrosuper",
   "location": "Metropolitana, Región Metropolitana",
@@ -3856,7 +3808,7 @@ window.OFFERS = [
   "url": "https://trabajos.agrosuper.cl/job/REGI%C3%93N-METROPOLITANA-DE-SANTIA-ADMINISTRATIVO-SUCURSAL-U2/1338794762/"
  },
  {
-  "id": 242,
+  "id": 239,
   "title": "Analista de Compensaciones y Discrepancias Logísticas",
   "company": "Falabella Retail",
   "location": "Lo Espejo, Metropolitana, Chile",
@@ -3872,7 +3824,7 @@ window.OFFERS = [
   "url": "https://muevete.falabella.com/detalle-oferta/633242/external"
  },
  {
-  "id": 243,
+  "id": 240,
   "title": "Administrativo/a de Tesorería PT Jornada 20 HORAS Tienda Vespucio",
   "company": "Falabella Retail",
   "location": "Santiago, Metropolitana, Chile",
@@ -3888,7 +3840,7 @@ window.OFFERS = [
   "url": "https://muevete.falabella.com/detalle-oferta/633221/external"
  },
  {
-  "id": 244,
+  "id": 241,
   "title": "Analista Contable Tributario - Las Condes",
   "company": "Gestión Global",
   "location": "Santiago, RM, CL",
@@ -3904,7 +3856,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-contable-tributario-las-condes-3779066"
  },
  {
-  "id": 245,
+  "id": 242,
   "title": "Analista de Administración y Contabilidad",
   "company": "Kabeli Selección",
   "location": "Santiago, RM, CL",
@@ -3920,7 +3872,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-administracion-y-contabilidad-3942096"
  },
  {
-  "id": 246,
+  "id": 243,
   "title": "Secretario Contable Administrativo - Programa Niños Situación Calle",
   "company": "Fundación Educere",
   "location": "Santiago, RM, CL",
@@ -3936,7 +3888,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/secretario-contable-administrativo-programa-ninos-situacion-calle-3942095"
  },
  {
-  "id": 247,
+  "id": 244,
   "title": "Administrativo de Facturación",
   "company": "Comercial Kuppel",
   "location": "Santiago, RM, CL",
@@ -3952,7 +3904,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-de-facturacion-3943414"
  },
  {
-  "id": 248,
+  "id": 245,
   "title": "Administrativo de RRHH en Obras.",
   "company": "INMOBILIARIA",
   "location": "Santiago, RM, CL",
@@ -3968,7 +3920,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-de-rrhh-en-obras-3943496"
  },
  {
-  "id": 249,
+  "id": 246,
   "title": "Administrativo Experiencia Recetas Medicas Rm",
   "company": "XINERLINK",
   "location": "Santiago, RM, CL",
@@ -3984,7 +3936,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-experiencia-recetas-medicas-rm-3943740"
  },
  {
-  "id": 250,
+  "id": 247,
   "title": "Administrativo junior por reemplazo",
   "company": "Entidad financiera",
   "location": "Santiago, RM, CL",
@@ -3998,5 +3950,53 @@ window.OFFERS = [
   "match": 73,
   "excerpt": "Entidad financiera: Buscamos Administrativo/a Junior para cubrir un reemplazo de vacaciones entre el 14 y el 18 de diciembre de 2026, apoyando tareas administrativas tanto en oficina como en terreno en la comuna de Las Condes. Funciones pri…",
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-junior-por-reemplazo-3943384"
+ },
+ {
+  "id": 248,
+  "title": "Analista Administrativo/A - Comuna Talagante",
+  "company": ".",
+  "location": "Talagante, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-16",
+  "date": "2026-12-04",
+  "match": 82,
+  "excerpt": ".: Se necesita Analista Administrativo/a para trabajar en la cumuna de Talagante. OFRECEMOS: - Renta líquida: $750.000. - Contrato inicial a plazo fijo, con posibilidad de pasar a indefinido según desempeño. - Estabilidad l…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-administrativo-a-comuna-talagante-3894296"
+ },
+ {
+  "id": 249,
+  "title": "Analista Contable",
+  "company": "Empresa del rubro retail y servicios",
+  "location": "Santiago, cerrillos; modalidad: presencial.",
+  "region": "RM",
+  "area": "Finanzas",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-16",
+  "date": "2026-12-04",
+  "match": 82,
+  "excerpt": "Empresa del rubro retail y servicios: Sobre nosotros: Somos una compañía consolidada, con operación de alto volumen y un equipo contable cercano que trabaja en conjunto para sacar el día a día adelante. Buscamos sumar a una persona operativa y analítica que …",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-contable-3943406"
+ },
+ {
+  "id": 250,
+  "title": "Analista Contable Junior",
+  "company": "SCHGroup: Hunting &amp; Solutions",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Finanzas",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 0,
+  "deadline": "2027-02-16",
+  "date": "2026-12-04",
+  "match": 99,
+  "excerpt": "SCHGroup: Hunting &amp; Solutions: DESCRIPCIÓN DEL PUESTO Sobre la Vacante Importante empresa del rubro logística y comercio exterior, con operación en Chile y conexiones con mercados internacionales. Buscamos incorporar a su equipo de Contabilidad a una …",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-contable-junior-3943628"
  }
 ];
