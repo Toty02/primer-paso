@@ -1,6 +1,438 @@
 window.OFFERS = [
  {
   "id": 1,
+  "title": "Administrativo/a de Base de Datos – Perfil Junior - Mok",
+  "company": "",
+  "location": "Santiago, Metropolitana",
+  "region": "RM",
+  "area": "Control de Gestión",
+  "source": "Computrabajo",
+  "seniority": "junior",
+  "years": 0,
+  "deadline": "",
+  "date": "2026-12-15",
+  "match": 78,
+  "excerpt": "Importante empresa del sector - Santiago - Las condes, R.Metropolitana Ocultaste esta oferta, pulsa Recuperar oferta pa…",
+  "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-de-base-de-datos-perfil-junior-mok-en-santiago-las-condes-5da678ab8a966f2b61373e686dcf3405"
+ },
+ {
+  "id": 2,
+  "title": "Programa de Inicio Profesional – Trade Marketing",
+  "company": "",
+  "location": "Las Condes, Santiago.",
+  "region": "RM",
+  "area": "Marketing",
+  "source": "Computrabajo",
+  "seniority": "junior",
+  "years": -1,
+  "deadline": "",
+  "date": "2026-12-15",
+  "match": 87,
+  "excerpt": "Importante empresa del sector - Santiago - Las condes, R.Metropolitana Ocultaste esta oferta, pulsa Recuperar oferta para verl…",
+  "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-programa-de-inicio-profesional-trade-marketing-en-santiago-las-condes-0C1C060FEA93893061373E686DCF3405"
+ },
+ {
+  "id": 3,
+  "title": "Analista Contable - Providencia",
+  "company": "Servicios expert",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Finanzas",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-26",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "Servicios expert: Objetivo del cargo Buscamos incorporar un/a Analista Contable responsable de ejecutar y apoyar el registro, clasificación, análisis y cuadratura de las operaciones contables y tributarias de ambas empresas, manteniendo i…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-contable-providencia-3934226"
+ },
+ {
+  "id": 4,
+  "title": "Administrativo De Reporte , Rancagua $720.000 Modalidad 4X4",
+  "company": "EMPRESA DE SEGURIDAD",
+  "location": "Rancagua, LI, CL",
+  "region": "O'Higgins",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "EMPRESA DE SEGURIDAD: Empresa de Seguridad Requiere -Administrativos de toma de Reportes Lugar de trabajo - Empresa de Seguridad / Rancagua Se Ofrece - Renta $720.000 Liquido - Modalidad 4x4 Rotativo día y noche Requisitos - Enseñanza Media C…",
+  "url": "https://www.chiletrabajos.cl/trabajo/administrativo-de-reporte-rancagua-720000-modalidad-4x4-3948217"
+ },
+ {
+  "id": 5,
+  "title": "Administrativo Logístico. San Bernardo",
+  "company": "The Brands Club",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "The Brands Club: ¡Sé parte de nuestro equipo y contribuye al éxito de nuestras operaciones logísticas! Importante empresa se encuentra en búsqueda de un(a) Administrativo(a) Logístico(a) para integrarse a su equipo de trabajo. Buscamos p…",
+  "url": "https://www.chiletrabajos.cl/trabajo/administrativo-logistico-san-bernardo-3948252"
+ },
+ {
+  "id": 6,
+  "title": "Analista de Coordinación de Turnos Médicos – Puente Alto",
+  "company": "ODMA - Consultores",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Otras",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 92,
+  "excerpt": "ODMA - Consultores: El cargo se encarga de planificar y cubrir turnos médicos, hacer seguimiento a la asistencia y responder oportunamente a los requerimientos de las instituciones de salud. Principales funciones • Planificar y coordinar tu…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-de-coordinacion-de-turnos-medicos-puente-alto-3948675"
+ },
+ {
+  "id": 7,
+  "title": "Analista De Escrituración Inmobiliarias",
+  "company": "Empresa Confidencial",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Otras",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 75,
+  "excerpt": "Empresa Confidencial: Estamos en búsqueda de un/a ANALISTA DE ESCRITURACIÓN INMOBILIARIAS para sumarse a un equipo PRINCIPALES RESPONSABILIDADES • Controlar y velar por el cumplimiento del proceso de desistimiento. • Elaborar y liderar comité…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-de-escrituracion-inmobiliarias-3948228"
+ },
+ {
+  "id": 8,
+  "title": "Analista de Precios y Márgenes (Pricing &amp; Margin Analyst)",
+  "company": "HR Profile",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Comercial",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 99,
+  "excerpt": "HR Profile: En HR Profile conectamos talento con oportunidades que generan impacto. Hoy buscamos a un/a Analista de Precios y Márgenes (Pricing & Margin Analyst) para incorporarse a una reconocida compañía multinacional líder en el …",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-de-precios-y-margenes-pricing-margin-analyst-3949095"
+ },
+ {
+  "id": 9,
+  "title": "Analista de Riesgo",
+  "company": "Creditu Administradora de Mutuos Hipotecarios S.A",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Otras",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 99,
+  "excerpt": "Creditu Administradora de Mutuos Hipotecarios S.A: ¡Únete a Creditú como nuestr@ próxim@ s. En Creditú no solo gestionamos créditos, construimos puentes. Buscamos mentes inquietas que no se conformen con lo tradicional y quieran transformar sus habilida…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-de-riesgo-3948496"
+ },
+ {
+  "id": 10,
+  "title": "Analista Junior de Adquisiciones y Logística – Ñuñoa",
+  "company": "Empresa Confidencial",
+  "location": "Ñuñoa, presencial, jornada completa.",
+  "region": "RM",
+  "area": "Operaciones",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 0,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 99,
+  "excerpt": "Empresa Confidencial: Para recién egresados/as, titulados/as y estudiantes de último año Empresa del rubro de seguridad electrónica y telecomunicaciones, en crecimiento, abre su primera oportunidad de ingreso para quien quiere partir su carre…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-junior-de-adquisiciones-y-logistica-nunoa-3948234"
+ },
+ {
+  "id": 11,
+  "title": "Analista Técnico-Comercial de Cuentas Clave (Sector Pecuario)",
+  "company": "Confidencial",
+  "location": "Rancagua, LI, CL / Remoto",
+  "region": "Remoto",
+  "area": "Comercial",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 78,
+  "excerpt": "Confidencial: Buscamos un/a Médico/a Veterinario/a con sólido criterio técnico, mentalidad analítica y orientación comercial para integrarse al área comercial de nuestro laboratorio. El cargo combina la asesoría técnica especializada …",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-tecnico-comercial-de-cuentas-clave-sector-pecuario-3948910"
+ },
+ {
+  "id": 12,
+  "title": "Asistente Administrativo",
+  "company": "NTI SPA",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "NTI SPA: Buscamos a una persona organizada, con iniciativa y buen trato con clientes y proveedores, que pueda tomar una solicitud, coordinar con las áreas responsables y hacerle seguimiento hasta su cierre. Principales funciones:…",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3948374"
+ },
+ {
+  "id": 13,
+  "title": "ASISTENTE ADMINISTRATIVO/A Y DE GERENCIA Part-time AM Providencia",
+  "company": "Reclutadora Chile Pro",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "Reclutadora Chile Pro: Trabaja de lunes a viernes, durante la mañana, en una organización en crecimiento. Buscamos una persona organizada, resolutiva y con excelentes habilidades comunicacionales para incorporarse a nuestro equipo administrati…",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-y-de-gerencia-part-time-am-providencia-3948407"
+ },
+ {
+  "id": 14,
+  "title": "Asistente Administrativa.",
+  "company": "Confidencial",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "Confidencial: ¡Buscamos Asistente Administrativa para Reemplazo (Pre y Postnatal)! Providencia ¿Eres una persona organizada, proactiva y con habilidades para coordinar múltiples tareas? ¡Esta oportunidad puede ser para ti! ¿Cuáles ser…",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-reemplazo-santiago-3949049"
+ },
+ {
+  "id": 15,
+  "title": "Asistente administrativo Santiago Proyecto",
+  "company": "Empresa confidencial",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "Empresa confidencial: ¡Súmate a nuestro equipo en Ingeniería de Transporte Javier Cortés S.A.! Nos encontramos en búsqueda de 2 Asistentes administrativos para integrarse a un gran proyecto! Sobre el cargo Buscamos profesionales con fuerte or…",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-santiago-proyecto-3948332"
+ },
+ {
+  "id": 16,
+  "title": "Asistente Contable / Secretaria Contable",
+  "company": "ECOPLASTICS",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Finanzas",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 78,
+  "excerpt": "ECOPLASTICS: Empresa ubicada en Quinta Normal requiere incorporar Asistente de Facturación (asistente contable o secretario (a) contable a su equipo de trabajo. Requisitos: Manejo de Softland, módulos de Facturación e Inventario (exc…",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-contable-secretaria-contable-3948884"
+ },
+ {
+  "id": 17,
+  "title": "Asistente de Recursos Humanos",
+  "company": "Anonima",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Personas",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "Anonima: Empresa ubicada en comuna de San Joaquin busca contratar un Asistente para su departamento de People, en el departamento de reclutamiento y selección, donde dentro de sus funciones se encontraran Elaboración de perfiles …",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-3948843"
+ },
+ {
+  "id": 18,
+  "title": "Asistente de Recursos Humanos - Reemplazo",
+  "company": "Praxis Personas",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Personas",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 99,
+  "excerpt": "Praxis Personas: Buscamos un/a Asistente de Recursos Humanos para apoyar la gestión administrativa y operativa del área para importante empresa del rubro inmobiliario. Principales funciones: -Apoyar los procesos de reclutamiento, selecci…",
+  "url": "https://www.chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-reemplazo-3947591"
+ },
+ {
+  "id": 19,
+  "title": "Contador Auditor Junior",
+  "company": "Potencial Organizacional",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Finanzas",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 99,
+  "excerpt": "Potencial Organizacional: Firma especializada en asesoría tributaria y legal, ubicada en Las Condes, busca un/a Contador/a Auditor/a para su área contable. Buscamos a alguien a quien le guste llevar contabilidad. El foco del cargo es contable: el…",
+  "url": "https://www.chiletrabajos.cl/trabajo/contador-auditor-junior-3949047"
+ },
+ {
+  "id": 20,
+  "title": "Coordinador de Compensación y Beneficios",
+  "company": "Importante empresa relacionada con la minería",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 75,
+  "excerpt": "Importante empresa relacionada con la minería: Coordinador/a de Compensación y Beneficios Santiago Empresa de servicios para la minería busca un/a Coordinador/a de Compensación y Beneficios para integrarse a su equipo en Santiago y liderar los procesos de…",
+  "url": "https://www.chiletrabajos.cl/trabajo/coordinador-de-compensacion-y-beneficios-3948611"
+ },
+ {
+  "id": 21,
+  "title": "Ejecutiva Comercial - Quinta Region",
+  "company": "CADEIN ABOGADOS",
+  "location": "Valparaíso, VS, CL / Remoto",
+  "region": "Remoto",
+  "area": "Comercial",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "CADEIN ABOGADOS: Estudio jurídico en busca de EJECUTIVA COMERCIAL. Que quiera desarrollarse profesionalmente en nuestro estudio jurídico. Principales funciones: - Resolver las consultas de los clientes del estudio jurídico. - Persona pro…",
+  "url": "https://www.chiletrabajos.cl/trabajo/ejecutiva-comercial-quinta-region-3948646"
+ },
+ {
+  "id": 22,
+  "title": "Ejecutivo comercial publicidad online y/o mailings",
+  "company": "Chiletrabajos",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Comercial",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-26",
+  "date": "2026-12-15",
+  "match": 82,
+  "excerpt": "Chiletrabajos: Estamos buscando un ejecutivo de ventas ( KAM ) de publicidad on-line para venta de espacios publicitarios de nuestra página (www.chiletrabajos.cl) además de ofrecer nuestro servicio de envíos de mail masivos para client…",
+  "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-publicidad-online-y-o-mailings-3915993"
+ },
+ {
+  "id": 23,
+  "title": "Estafeta Administrativo -Part-Time",
+  "company": "CENTRO DIALISIS ÑUÑOA SPA",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "CENTRO DIALISIS ÑUÑOA SPA: Se necesita chofer y estafera para apoyar las actividades de los Centros de Diálisis en cuanto a traslado de pacientes, envío de correspondencia, requerimientos de trámites institucionales internos y externos, compras, r…",
+  "url": "https://www.chiletrabajos.cl/trabajo/estafeta-administrativo-part-time-3948923"
+ },
+ {
+  "id": 24,
+  "title": "Ingeniero(A) Control De Gestión",
+  "company": "JRI Ingeniería",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Control de Gestión",
+  "source": "ChileTrabajos",
+  "seniority": "no_indicado",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 61,
+  "excerpt": "JRI Ingeniería: JRI Ingeniería es una empresa chilena con 44 años de experiencia dedicada a la Ingeniería multidisciplinaria en proyectos mineros e industriales. Nuestro sello es la búsqueda de la excelencia en ingeniería y gestión de p…",
+  "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-control-de-gestion-3948535"
+ },
+ {
+  "id": 25,
+  "title": "Junior Administrativa",
+  "company": "AGENCIA",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 73,
+  "excerpt": "AGENCIA: (mujer), trabajos de oficina, trámites, etc Computación Nivel Usuario Santiago Centro",
+  "url": "https://www.chiletrabajos.cl/trabajo/junior-administrativa-3948560"
+ },
+ {
+  "id": 26,
+  "title": "Junior Administrativo",
+  "company": "FARMACIAS SANTA GEMITA",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Administración",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": -1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 73,
+  "excerpt": "FARMACIAS SANTA GEMITA: En Farmacias estamos buscando una persona responsable, proactiva y organizada para integrarse a nuestro equipo de trabajo. Principales funciones: Recepción, revisión y almacenamiento de mercadería. Preparación y despacho…",
+  "url": "https://www.chiletrabajos.cl/trabajo/junior-administrativo-3931377"
+ },
+ {
+  "id": 27,
+  "title": "Analista de Desarrollo Organizacional y Experiencia del Colaborador",
+  "company": "Confidencial",
+  "location": "Santiago, RM, CL",
+  "region": "RM",
+  "area": "Otras",
+  "source": "ChileTrabajos",
+  "seniority": "junior",
+  "years": 1,
+  "deadline": "2027-02-27",
+  "date": "2026-12-15",
+  "match": 92,
+  "excerpt": "Confidencial: Buscamos para uno de nuestros clientes a un/a , con energía, iniciativa y motivación por aportar ideas, implementar mejoras y contribuir al desarrollo de…",
+  "url": "https://www.chiletrabajos.cl/trabajo/analista-de-desarrollo-organizacional-y-experiencia-del-colaborador-3949102"
+ },
+ {
+  "id": 28,
   "title": "Contador Auditor en Procesum Consultores - Santiago",
   "company": "",
   "location": "Santiago",
@@ -16,7 +448,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/contador-auditor-at-procesum-consultores-4499916163"
  },
  {
-  "id": 2,
+  "id": 29,
   "title": "Analista de Datos - noviembre 2026",
   "company": "",
   "location": "",
@@ -32,7 +464,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/analista-de-datos-cooperativa-agricola-lechera-santiago-ltda-1118519371.html"
  },
  {
-  "id": 3,
+  "id": 30,
   "title": "Asistente Administrativo de Operaciones - Santiago ...",
   "company": "",
   "location": "Santiago",
@@ -48,7 +480,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/asistente-administrativo-de-operaciones-santiago-licencia-clase-b-deseable-manpowergroup-chile-1118391087.html"
  },
  {
-  "id": 4,
+  "id": 31,
   "title": "Auxiliar administrativo y operativo",
   "company": "Ingenio Cerámico",
   "location": "",
@@ -64,7 +496,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/442630832598313/posts/3264306367097398/"
  },
  {
-  "id": 5,
+  "id": 32,
   "title": "Asistente de Capacitación para Área de Operaciones (Chile)",
   "company": "Bureau Veritas",
   "location": "R.Metropolitana, Santiago - Macul, Chile",
@@ -80,7 +512,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-capacitacion-para-area-de-operaciones-chile-en-santiago-macul-96E5B289EAD2D8DD61373E686DCF3405"
  },
  {
-  "id": 6,
+  "id": 33,
   "title": "Junior Administrativo",
   "company": "KPGroup",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -96,7 +528,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-junior-administrativo-en-santiago-centro-6D83A04A60A27C1E61373E686DCF3405"
  },
  {
-  "id": 7,
+  "id": 34,
   "title": "Asistente Servicio a Cliente y Ventas Tienda/FT42hrs",
   "company": "Sodimac",
   "location": "Las Condes, Metropolitana, Chile",
@@ -112,7 +544,7 @@ window.OFFERS = [
   "url": "https://muevete.falabella.com/detalle-oferta/633983/external"
  },
  {
-  "id": 8,
+  "id": 35,
   "title": "Asistente de Marketing | Comercial",
   "company": "PRECISION",
   "location": "Huechuraba, Metropolitana de Santiago, CL",
@@ -128,7 +560,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160929-asistente-de-marketing-comercial"
  },
  {
-  "id": 9,
+  "id": 36,
   "title": "Analista de Beneficios y Servicio a Personas",
   "company": "Tawa Chile S.A.",
   "location": "Las Condes, Metropolitana de Santiago, CL",
@@ -144,7 +576,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6161266-analista-de-beneficios-y-servicio-a-personas"
  },
  {
-  "id": 10,
+  "id": 37,
   "title": "Analista de Comunicación Digital",
   "company": "Empresa Confidencial",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -160,7 +592,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6161291-analista-de-comunicacion-digital"
  },
  {
-  "id": 11,
+  "id": 38,
   "title": "Administrativo Programa Salud Integral (USI) - Centros Médicos",
   "company": "Centros Médicos y Dentales RedSalud",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -176,7 +608,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6161386-administrativo-programa-salud-integral-usi-centros-medicos"
  },
  {
-  "id": 12,
+  "id": 39,
   "title": "Analista de Tesorería",
   "company": "Grupo Axo",
   "location": "Huechuraba, Metropolitana de Santiago, CL",
@@ -192,7 +624,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6161432-analista-de-tesoreria"
  },
  {
-  "id": 13,
+  "id": 40,
   "title": "Analista Back Office Financiero (Reemplazo).",
   "company": "Robert Half Internacional EST Ltda.",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -208,7 +640,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6161483-analista-back-office-financiero-reemplazo"
  },
  {
-  "id": 14,
+  "id": 41,
   "title": "Asistente Administrativo",
   "company": "",
   "location": "San Fernando",
@@ -224,7 +656,7 @@ window.OFFERS = [
   "url": "https://municipalidadsanfernando.cl/omil/asistente-administrativo/"
  },
  {
-  "id": 15,
+  "id": 42,
   "title": "Asistente administrativo/a",
   "company": "CIATOB",
   "location": "Santiago de Surco",
@@ -240,7 +672,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/558898210822065/posts/30118042867814208/"
  },
  {
-  "id": 16,
+  "id": 43,
   "title": "Coordinador/a de Operaciones y Asistencia Técnica",
   "company": "",
   "location": "Región Metropolitana",
@@ -256,7 +688,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/Dg2YNMfP-Wx/"
  },
  {
-  "id": 17,
+  "id": 44,
   "title": "Administrativo/a de Base de Datos – Perfil Junior",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -272,7 +704,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-de-base-de-datos-perfil-junior-mok-en-santiago-las-condes-5DA678AB8A966F2B61373E686DCF3405"
  },
  {
-  "id": 18,
+  "id": 45,
   "title": "Asistente De Operaciones",
   "company": "Dirección de Previsión de Carabineros de Chile",
   "location": "Santiago, Región Metropolitana de Santiago",
@@ -288,7 +720,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145573&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 19,
+  "id": 46,
   "title": "Asistente de gestión de Asistencia Santiago Centro",
   "company": "Promarco",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -304,7 +736,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-gestion-de-asistencia-santiago-centro-en-santiago-centro-5664A45043C4D5A461373E686DCF3405"
  },
  {
-  "id": 20,
+  "id": 47,
   "title": "Coordinador/a de Operaciones y Asistencia Técnica",
   "company": "People Go",
   "location": "Pudahuel, Región Metropolitana, Chile",
@@ -320,7 +752,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/Dg2ZbPMD-_Q/"
  },
  {
-  "id": 21,
+  "id": 48,
   "title": "Vendedor trainee Tarjetas de Crédito",
   "company": "Salesland",
   "location": "R.Metropolitana, San Bernardo, Chile",
@@ -336,7 +768,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-vendedor-trainee-tarjetas-de-credito-full-time-san-bernardo-en-san-bernardo-0770B6E32E193FBE61373E686DCF3405"
  },
  {
-  "id": 22,
+  "id": 49,
   "title": "Asistente Administrativo(a) / Vitacura",
   "company": "Sodexo Chile SA",
   "location": "R.Metropolitana, Santiago - Vitacura, Chile",
@@ -352,7 +784,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativoa-vitacura-en-santiago-vitacura-2E135DD682A988B561373E686DCF3405"
  },
  {
-  "id": 23,
+  "id": 50,
   "title": "Ingeniero Gestion Produccion",
   "company": "Agrosuper",
   "location": "Región de O'Higgins",
@@ -368,7 +800,7 @@ window.OFFERS = [
   "url": "https://trabajos.agrosuper.cl/job/LIBERTADOR-GENERAL-BERNARDO-O'-INGENIERO-GESTION-PRODUCCION-U1/1339016062/"
  },
  {
-  "id": 24,
+  "id": 51,
   "title": "Base de Datos - Reemplazo periodo estival Asistente Administrativo(a)",
   "company": "Dirección de Previsión de Carabineros de Chile / Hospital DIPRECA",
   "location": "Las Condes, Región Metropolitana de Santiago",
@@ -384,7 +816,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145600&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 25,
+  "id": 52,
   "title": "Jefatura Unidad de Planificación y Gestión de Contratos",
   "company": "Servicio de Salud Metropolitano Central / Hospital El Carmen Dr. Luis Valentín Ferrada",
   "location": "Maipu, Región Metropolitana de Santiago",
@@ -400,7 +832,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145585&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 26,
+  "id": 53,
   "title": "Ejecutivo Comercial Apoyo de Vacaciones/ Paris Quilín",
   "company": "Cencosud Scotiabank",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -416,7 +848,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160975-ejecutivo-comercial-apoyo-de-vacaciones-paris-quilin"
  },
  {
-  "id": 27,
+  "id": 54,
   "title": "Administrativo/a para Operaciones",
   "company": "Empresa Confidencial",
   "location": "Pudahuel, Metropolitana de Santiago, CL",
@@ -432,7 +864,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160991-administrativo-a-para-operaciones"
  },
  {
-  "id": 28,
+  "id": 55,
   "title": "Ecommerce BI Analyst",
   "company": "DOMIA Smart",
   "location": "Santiago, Región Metropolitana, Chile",
@@ -448,7 +880,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/455598760425992/posts/1161693899816471/"
  },
  {
-  "id": 29,
+  "id": 56,
   "title": "Administrativo(a) de Seguridad de las dependencias, Sección de Servicios Generales - Departamento de Operaciones, División de Administración General",
   "company": "Subsecretaría de Educación",
   "location": "Santiago, Región Metropolitana de Santiago",
@@ -464,7 +896,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=144875&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 30,
+  "id": 57,
   "title": "Administrativo(a) de Apoyo – Sección de Recursos Físicos, Departamento de Operaciones, División de Administración General.",
   "company": "Subsecretaría de Educación",
   "location": "Santiago, Región Metropolitana de Santiago",
@@ -480,7 +912,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=140079&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 31,
+  "id": 58,
   "title": "Administrativo Recursos Humanos",
   "company": "Transporte Público",
   "location": "Santiago, RM, CL",
@@ -496,7 +928,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-recursos-humanos-3901766"
  },
  {
-  "id": 32,
+  "id": 59,
   "title": "Asistente administrativo contable Y RRHH El postulante a administrativo debe po",
   "company": "Román Spa",
   "location": "Santiago, RM, CL",
@@ -512,7 +944,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-contable-y-rrhh-el-postulante-a-administrativo-debe-po-3948200"
  },
  {
-  "id": 33,
+  "id": 60,
   "title": "Encargado/a de Compras Públicas",
   "company": "",
   "location": "Rancagua",
@@ -528,7 +960,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/DgxVRiwETBB/"
  },
  {
-  "id": 34,
+  "id": 61,
   "title": "Asistente Comercial - diciembre 2026",
   "company": "",
   "location": "",
@@ -544,7 +976,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/asistente-comercial-ripley-1118695430.html"
  },
  {
-  "id": 35,
+  "id": 62,
   "title": "Asistente de RRHH",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -560,7 +992,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-rrhh-en-santiago-providencia-FC1CEED822364AB861373E686DCF3405"
  },
  {
-  "id": 36,
+  "id": 63,
   "title": "Asistente de Marketing | Leads y Seguimiento Comercial",
   "company": "PRECISION",
   "location": "Huechuraba, Metropolitana de Santiago, CL",
@@ -576,7 +1008,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160929-asistente-de-marketing-leads-y-seguimiento-comercial"
  },
  {
-  "id": 37,
+  "id": 64,
   "title": "Analista de Pricing - Rubro Inmobiliario en Euro",
   "company": "",
   "location": "",
@@ -592,7 +1024,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/analista-de-pricing-rubro-inmobiliario-at-euro-4498341114"
  },
  {
-  "id": 38,
+  "id": 65,
   "title": "Business Analyst Junior",
   "company": "",
   "location": "Santiago",
@@ -608,7 +1040,7 @@ window.OFFERS = [
   "url": "https://www.getonbrd.com/jobs/innovacion-agilidad/business-analyst-junior-bc-tecnologia-santiago"
  },
  {
-  "id": 39,
+  "id": 66,
   "title": "Analista de Operaciones y Gestión de Proveedores",
   "company": "",
   "location": "Santiago",
@@ -624,7 +1056,7 @@ window.OFFERS = [
   "url": "https://www.getonbrd.com:2053/jobs/operaciones-management/analista-de-operaciones-y-gestion-de-proveedores-bc-tecnologia-santiago"
  },
  {
-  "id": 40,
+  "id": 67,
   "title": "Staff de Customer",
   "company": "Grupo GEJA",
   "location": "",
@@ -640,7 +1072,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/GrupoGEJA/posts/-nueva-oportunidad-laboraleres-reci%C3%A9n-egresado-y-buscas-desarrollarte-en-la-indu/1688904273278361/"
  },
  {
-  "id": 41,
+  "id": 68,
   "title": "Junior Administrativo",
   "company": "Sociedad de Aseos Integrales SPA",
   "location": "Santiago",
@@ -656,7 +1088,7 @@ window.OFFERS = [
   "url": "https://cl.trabajo.org/empleo-auxiliar+administrativo+administrativo+junior/Santiago?page=4"
  },
  {
-  "id": 42,
+  "id": 69,
   "title": "Ing. Civil / Ing. Comercial / Adm. de Empresas",
   "company": "Underfive",
   "location": "",
@@ -672,7 +1104,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/underfive_estamos-contratando-te-gustan-los-activity-7536465144831209475-m93b"
  },
  {
-  "id": 43,
+  "id": 70,
   "title": "Administrativo/A Tesorería A Honorarios Por Vacaciones",
   "company": "Interclínica Cordillera",
   "location": "Av. Alejandro Fleming 7889, Las condes",
@@ -688,7 +1120,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-a-tesoreria-a-honorarios-por-vacaciones-3947527"
  },
  {
-  "id": 44,
+  "id": 71,
   "title": "Administrativo Terreno",
   "company": "DELONIX",
   "location": "Rancagua, LI, CL",
@@ -704,7 +1136,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-terreno-3947505"
  },
  {
-  "id": 45,
+  "id": 72,
   "title": "Analista Contable - Área Finanzas y Facturación",
   "company": "COMPUTER GENERATED SOLUTIONS CHILES.A.",
   "location": "Santiago, RM, CL",
@@ -720,7 +1152,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-contable-area-finanzas-y-facturacion-3947868"
  },
  {
-  "id": 46,
+  "id": 73,
   "title": "Analista de Control y Seguimiento",
   "company": "Empresa de servicios",
   "location": "Santiago, RM, CL",
@@ -736,7 +1168,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-control-y-seguimiento-3947647"
  },
  {
-  "id": 47,
+  "id": 74,
   "title": "Analista de Datos – Calidad y Datos Maestros (SQL/Python)",
   "company": "Localshop",
   "location": "Providencia, Región Metropolitana",
@@ -752,7 +1184,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-datos-calidad-y-datos-maestros-sql-python-3947386"
  },
  {
-  "id": 48,
+  "id": 75,
   "title": "Analista de Marketing - Santiago",
   "company": "Grupo Avanza",
   "location": "Santiago, RM, CL",
@@ -768,7 +1200,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-marketing-santiago-3947459"
  },
  {
-  "id": 49,
+  "id": 76,
   "title": "Analista de Operaciones Facturación",
   "company": "INTEGRACION LOGISTICA INLOG SPA",
   "location": "Santiago, RM, CL",
@@ -784,7 +1216,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-facturacion-3947730"
  },
  {
-  "id": 50,
+  "id": 77,
   "title": "Analista de Planificación",
   "company": "Empresa de Transporte",
   "location": "Santiago, RM, CL",
@@ -800,7 +1232,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-planificacion-3947318"
  },
  {
-  "id": 51,
+  "id": 78,
   "title": "Asistente Administrativo",
   "company": "EL PATRON DEL SUSHI",
   "location": "Rancagua, LI, CL",
@@ -816,7 +1248,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3947435"
  },
  {
-  "id": 52,
+  "id": 79,
   "title": "Asistente Comercial – Lampa, sector Chicauma VITATEX",
   "company": "VITATEX SPA",
   "location": "Santiago, RM, CL",
@@ -832,7 +1264,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-comercial-lampa-sector-chicauma-vitatex-3947319"
  },
  {
-  "id": 53,
+  "id": 80,
   "title": "Asistente de Marketing",
   "company": "Consultora de Tecnología",
   "location": "Santiago, RM, CL / Remoto",
@@ -848,7 +1280,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-de-marketing-3947852"
  },
  {
-  "id": 54,
+  "id": 81,
   "title": "Asistente de Recursos Humanos",
   "company": "Praxis Personas",
   "location": "Santiago, RM, CL",
@@ -864,7 +1296,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-3947591"
  },
  {
-  "id": 55,
+  "id": 82,
   "title": "Ejecutivo Comercial- KAM , Experiencia Venta de GPS",
   "company": "Núcleo Humano",
   "location": "Santiago, RM, CL",
@@ -880,7 +1312,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-kam-experiencia-venta-de-gps-3947330"
  },
  {
-  "id": 56,
+  "id": 83,
   "title": "¡Se Busca Digitador/A Administrativo/A!",
   "company": "Empresa de trasnporte La Florida",
   "location": "Cercanías Metro Los Quillayes, La Florida.",
@@ -896,7 +1328,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/se-busca-digitador-a-administrativo-a-3947910"
  },
  {
-  "id": 57,
+  "id": 84,
   "title": "Analista de Compras - Ñuñoa",
   "company": "Empresa Confidencial",
   "location": "Santiago, RM, CL",
@@ -912,7 +1344,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-compras-nunoa-3947995"
  },
  {
-  "id": 58,
+  "id": 85,
   "title": "Asistente Administrativa",
   "company": "Global Group Vm SRL",
   "location": "Santiago",
@@ -928,7 +1360,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/100063570131768/posts/nueva-oportunidad-laboral-puesto-asistente-administrativa-santiago-empresa-globa/1852783060184014/"
  },
  {
-  "id": 59,
+  "id": 86,
   "title": "ASISTENTE ADMINISTRATIVA",
   "company": "Agencia de Empleos Orion ADM",
   "location": "Santiago",
@@ -944,7 +1376,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/DgvfnEZo4gv/"
  },
  {
-  "id": 60,
+  "id": 87,
   "title": "Asistente de Ventas",
   "company": "Expreso Norte",
   "location": "Santiago",
@@ -960,7 +1392,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/reel/DgxPdJuu1gQ/"
  },
  {
-  "id": 61,
+  "id": 88,
   "title": "analista de ingenieria industrial junior - santiago",
   "company": "",
   "location": "Santiago",
@@ -976,7 +1408,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/analista-de-ingenieria-industrial-junior-santiago-at-plaenge-chile-4499168883"
  },
  {
-  "id": 62,
+  "id": 89,
   "title": "Asistente Administrativo/a - Santiago",
   "company": "",
   "location": "Santiago",
@@ -992,7 +1424,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/asistente-administrativo-a-at-g-mining-services-g-services-miniers-4497614341"
  },
  {
-  "id": 63,
+  "id": 90,
   "title": "Ayudante Administrativo",
   "company": "Empresa líder en autopistas",
   "location": "",
@@ -1008,7 +1440,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/1212962610401780/posts/1731390655225637/"
  },
  {
-  "id": 64,
+  "id": 91,
   "title": "Contable - Administrativo",
   "company": "",
   "location": "Región Metropolitana",
@@ -1024,7 +1456,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/1387751478567668/posts/2038349066841236/"
  },
  {
-  "id": 65,
+  "id": 92,
   "title": "Coordinador(a) Unidad Desarrollo Organizacional y Cambio",
   "company": "Servicio de Salud Metropolitano Sur Oriente",
   "location": "Puente Alto, Región Metropolitana de Santiago",
@@ -1040,7 +1472,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145481&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 66,
+  "id": 93,
   "title": "Administrativo/a Volante Reemplazo por 3 meses",
   "company": "Clínica Hospital del profesor",
   "location": "Estación Central, Metropolitana de Santiago, CL",
@@ -1056,7 +1488,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160709-administrativo-a-volante-reemplazo-por-3-meses"
  },
  {
-  "id": 67,
+  "id": 94,
   "title": "Analista Backoffice",
   "company": "Manpower",
   "location": "Providencia, Metropolitana de Santiago, CL",
@@ -1072,7 +1504,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160860-analista-backoffice"
  },
  {
-  "id": 68,
+  "id": 95,
   "title": "Junior Business Analyst - Myworkdayjobs.com",
   "company": "",
   "location": "",
@@ -1088,7 +1520,7 @@ window.OFFERS = [
   "url": "https://clemson.wd12.myworkdayjobs.com/en-US/Clemson_Careers/job/Junior-Business-Anaylst_JR-10033/apply"
  },
  {
-  "id": 69,
+  "id": 96,
   "title": "Administrativo/a de Comercio Exterior",
   "company": "",
   "location": "Santiago, Región Metropolitana",
@@ -1104,7 +1536,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/DgypvJpvF8E/"
  },
  {
-  "id": 70,
+  "id": 97,
   "title": "CONSERJE ADMINISTRATIVO",
   "company": "",
   "location": "Santiago",
@@ -1120,7 +1552,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/328042094293617/posts/2704531419977994/"
  },
  {
-  "id": 71,
+  "id": 98,
   "title": "Administrativo/a de Remuneraciones",
   "company": "Pacific Nut",
   "location": "San Bernardo, Región Metropolitana",
@@ -1136,7 +1568,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/trabajando.comchile/posts/nueva-oportunidad-laboral-en-pacific-nut-administrativoa-de-remuneraciones-apoyo/1608495254652623/"
  },
  {
-  "id": 72,
+  "id": 99,
   "title": "Ingeniero Comercial para el sector industrial",
   "company": "",
   "location": "",
@@ -1152,7 +1584,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/DgyI2kzv1Q_/"
  },
  {
-  "id": 73,
+  "id": 100,
   "title": "Asistente Administrativo Facturación - Proyecto 3 meses",
   "company": "Bix S.A.",
   "location": "R.Metropolitana, Santiago - Renca, Chile",
@@ -1168,7 +1600,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativo-facturacion-proyecto-3-meses-en-santiago-renca-0FFE81902C83E16461373E686DCF3405"
  },
  {
-  "id": 74,
+  "id": 101,
   "title": "Analista Junior de Control de Operaciones y Garantías - Santiago Centro",
   "company": "Progesys",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -1184,7 +1616,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-junior-de-control-de-operaciones-y-garantias-santiago-centro-en-santiago-centro-38250E89E3EAA3C561373E686DCF3405"
  },
  {
-  "id": 75,
+  "id": 102,
   "title": "Procurador/a Administrativo/a",
   "company": "BancoEstado",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -1200,7 +1632,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160527-procurador-a-administrativo-a"
  },
  {
-  "id": 76,
+  "id": 103,
   "title": "Coordinador/a de Operaciones y Asistencia Técnica",
   "company": "PeopleGo",
   "location": "Colina, Metropolitana de Santiago, CL",
@@ -1216,7 +1648,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160610-coordinador-a-de-operaciones-y-asistencia-tecnica"
  },
  {
-  "id": 77,
+  "id": 104,
   "title": "Analista Gestión Financiera de Proyectos",
   "company": "Universidad de los Andes",
   "location": "Las Condes, Metropolitana de Santiago, CL",
@@ -1232,7 +1664,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160639-analista-gestion-financiera-de-proyectos"
  },
  {
-  "id": 78,
+  "id": 105,
   "title": "Consultor/a (Ingeniero Comercial o Civil Industrial)",
   "company": "CFT Estatal de O'Higgins",
   "location": "Región de O'Higgins, Chile",
@@ -1248,7 +1680,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/cftestataldeohiggins/posts/trabaja-con-nosotros-en-el-cft-estatal-de-ohiggins-estamos-buscando-una-consulto/1194438813104282/"
  },
  {
-  "id": 79,
+  "id": 106,
   "title": "Asistente Comercial Leasing",
   "company": "Grupo Tawa",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -1264,7 +1696,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-comercial-leasing-en-santiago-centro-DA2A432DA5307C1261373E686DCF3405"
  },
  {
-  "id": 80,
+  "id": 107,
   "title": "Asistente de Reclutamiento y Selección - ECR Group",
   "company": "ECRGROUP®️",
   "location": "R.Metropolitana, Santiago - Ñuñoa, Chile",
@@ -1280,7 +1712,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-reclutamiento-y-seleccion-ecr-group-en-santiago-nunoa-1A31C9264D29ACED61373E686DCF3405"
  },
  {
-  "id": 81,
+  "id": 108,
   "title": "Analista de control de gestión - $800.000 líquidos / Ñuñoa",
   "company": "Alternattiva",
   "location": "R.Metropolitana, Santiago - Ñuñoa, Chile",
@@ -1296,7 +1728,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-control-de-gestion-800000-liquidos-nunoa-en-santiago-nunoa-0B7FB89486F81DAE61373E686DCF3405"
  },
  {
-  "id": 82,
+  "id": 109,
   "title": "Analista control de Gestión - Dental Assist",
   "company": "Applicant AI",
   "location": "R.Metropolitana, Santiago - Huechuraba, Chile",
@@ -1312,7 +1744,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-control-de-gestion-dental-assist-en-santiago-huechuraba-67893D4F3223D7E761373E686DCF3405"
  },
  {
-  "id": 83,
+  "id": 110,
   "title": "Administrativo Gestión Documental- SAN BERNARDO",
   "company": "PF Alimentos",
   "location": "San Bernardo, RM, CL",
@@ -1328,7 +1760,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-gestion-documental-san-bernardo-3947146"
  },
  {
-  "id": 84,
+  "id": 111,
   "title": "Analista Comercial E-commerce",
   "company": "REBONEC",
   "location": "Santiago, RM, CL",
@@ -1344,7 +1776,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-comercial-e-commerce-3946971"
  },
  {
-  "id": 85,
+  "id": 112,
   "title": "Analista de Compras – Empresa del rubro gastronómico",
   "company": "Brands GI",
   "location": "Santiago, RM, CL",
@@ -1360,7 +1792,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-compras-empresa-del-rubro-gastronomico-3946846"
  },
  {
-  "id": 86,
+  "id": 113,
   "title": "Analista de Procesos y Funcional Jr",
   "company": "BCTecnologia",
   "location": "Santiago, RM, CL",
@@ -1376,7 +1808,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-procesos-y-funcional-jr-3946811"
  },
  {
-  "id": 87,
+  "id": 114,
   "title": "Analista Operacional Seguros de Vida",
   "company": "EST Partner Consulting",
   "location": "Santiago, RM, CL",
@@ -1392,7 +1824,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-operacional-seguros-de-vida-3906783"
  },
  {
-  "id": 88,
+  "id": 115,
   "title": "Analista Operacional Servicio Caja",
   "company": "EST Partner Consulting",
   "location": "Santiago, RM, CL",
@@ -1408,7 +1840,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-operacional-servicio-caja-3946554"
  },
  {
-  "id": 89,
+  "id": 116,
   "title": "Asistente Administrativo",
   "company": "Inmobiliaria y Constructora Nueva Pacifico Sur SA",
   "location": "Santiago, RM, CL",
@@ -1424,7 +1856,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3946390"
  },
  {
-  "id": 90,
+  "id": 117,
   "title": "Asistente Administrativo",
   "company": "GSM",
   "location": "Providencia",
@@ -1440,7 +1872,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3946655"
  },
  {
-  "id": 91,
+  "id": 118,
   "title": "Asistente Administrativo/a - Las Condes",
   "company": "huntingpersonas",
   "location": "Santiago, RM, CL",
@@ -1456,7 +1888,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-las-condes-3946754"
  },
  {
-  "id": 92,
+  "id": 119,
   "title": "Asistente de Recursos Humanos",
   "company": "CF Ingenieros",
   "location": "Santiago, RM, CL",
@@ -1472,7 +1904,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-de-recursos-humanos-3946886"
  },
  {
-  "id": 93,
+  "id": 120,
   "title": "Ejecutivo comercial",
   "company": "Entel Connect Center",
   "location": "Santiago, RM, CL",
@@ -1488,7 +1920,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-full-time-santiago-hibrido-3947113"
  },
  {
-  "id": 94,
+  "id": 121,
   "title": "Ejecutivo Comercial Pool/ Paris Alto Las Condes",
   "company": "Cencosud Scotiabank",
   "location": "Santiago, RM, CL",
@@ -1504,7 +1936,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-pool-paris-alto-las-condes-3946797"
  },
  {
-  "id": 95,
+  "id": 122,
   "title": "Junior Administrativo De Gerencia - Las Condes",
   "company": "GRUPO RH",
   "location": "Santiago, RM, CL",
@@ -1520,7 +1952,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/junior-administrativo-de-gerencia-las-condes-3946848"
  },
  {
-  "id": 96,
+  "id": 123,
   "title": "Asistente RRHH - Contable para empresa de Transporte en San Bernardo",
   "company": "Román Spa",
   "location": "Santiago, RM, CL",
@@ -1536,7 +1968,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-rrhh-contable-para-empresa-de-transporte-en-san-bernardo-3947251"
  },
  {
-  "id": 97,
+  "id": 124,
   "title": "analista riesgo para financiamiento automotriz",
   "company": "",
   "location": "",
@@ -1552,7 +1984,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160491-analista-riesgo-para-financiamiento-automotriz"
  },
  {
-  "id": 98,
+  "id": 125,
   "title": "Nuevos Talentos - Ingeniería Comercial",
   "company": "INMERCO",
   "location": "",
@@ -1568,7 +2000,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/DgsuAH7FnX3/"
  },
  {
-  "id": 99,
+  "id": 126,
   "title": "Ejecutivos comerciales",
   "company": "",
   "location": "Santiago Centro",
@@ -1584,7 +2016,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/180065086887036/posts/1492255915667940/"
  },
  {
-  "id": 100,
+  "id": 127,
   "title": "Técnico/a Administrativo/a – Área Finanzas / SIGFE",
   "company": "Hospital",
   "location": "Chile",
@@ -1600,7 +2032,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/empleoschileve_ofertalaboral-empleochile-finanzas-activity-7535384535845351425-Ao--"
  },
  {
-  "id": 101,
+  "id": 128,
   "title": "Asesor Comercial B2C - diciembre 2026",
   "company": "",
   "location": "",
@@ -1616,7 +2048,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/asesor-comercial-b2c-1118695126.html"
  },
  {
-  "id": 102,
+  "id": 129,
   "title": "Administrativo/a Abastecimiento Providencia",
   "company": "XinerLink",
   "location": "R.Metropolitana, Santiago - Providencia, Chile",
@@ -1632,7 +2064,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-administrativoa-abastecimiento-providencia-en-santiago-providencia-51CAFDAF0110CF8061373E686DCF3405"
  },
  {
-  "id": 103,
+  "id": 130,
   "title": "Encargado(a) de Estudios de Licitaciones y Administración Comercial",
   "company": "CASSIGOLI ARQUITECTOS ASOCIADOS SPA.",
   "location": "R.Metropolitana, Santiago - Ñuñoa, Chile",
@@ -1648,7 +2080,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-encargadoa-de-estudios-de-licitaciones-y-administracion-comercial-en-santiago-nunoa-CA06987FD1BCEECE61373E686DCF3405"
  },
  {
-  "id": 104,
+  "id": 131,
   "title": "Asistente Administrativo(a)",
   "company": "Servicio de Salud Metropolitano Oriente / Dirección del Servicio de Salud Metropolitano Oriente",
   "location": "Providencia, Región Metropolitana de Santiago",
@@ -1664,7 +2096,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145532&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 105,
+  "id": 132,
   "title": "Asistente administrativo - Registros Clínicos (reemplazo maternal/contrato empresa externa)",
   "company": "Clínica Dávila y Servicios Médicos S.A",
   "location": "Recoleta, Metropolitana de Santiago, CL",
@@ -1680,7 +2112,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160286-asistente-administrativo-registros-clinicos-reemplazo-maternal-contrato-empresa-externa"
  },
  {
-  "id": 106,
+  "id": 133,
   "title": "Analista De Proyectos Motor y Parametria",
   "company": "Banco Falabella",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -1696,7 +2128,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160294-analista-de-proyectos-motor-y-parametria"
  },
  {
-  "id": 107,
+  "id": 134,
   "title": "Administrativo recién titulado para Control de Proveedores",
   "company": "COCHA",
   "location": "Las Condes, Metropolitana de Santiago, CL",
@@ -1712,7 +2144,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160358-administrativo-recien-titulado-para-control-de-proveedores"
  },
  {
-  "id": 108,
+  "id": 135,
   "title": "Asistente Administrativo",
   "company": "Empresa Confidencial",
   "location": "Pudahuel, Metropolitana de Santiago, CL",
@@ -1728,7 +2160,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160359-asistente-administrativo"
  },
  {
-  "id": 109,
+  "id": 136,
   "title": "Analista de Logística Inversa y Devoluciones",
   "company": "The line Group",
   "location": "Vitacura, Metropolitana de Santiago, CL",
@@ -1744,7 +2176,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6160362-analista-de-logistica-inversa-y-devoluciones"
  },
  {
-  "id": 110,
+  "id": 137,
   "title": "Analista de Procesos y Funcional Jr",
   "company": "",
   "location": "Santiago",
@@ -1760,7 +2192,7 @@ window.OFFERS = [
   "url": "https://www.getonbrd.com/jobs/operaciones-management/analista-de-procesos-y-funcional-jr-bc-tecnologia-santiago-2cd6"
  },
  {
-  "id": 111,
+  "id": 138,
   "title": "Junior Administrativo de Servicios generales de Lunes a Viernes $565.250 líquidos, comuna Huechuraba",
   "company": "ARAMARK",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -1776,7 +2208,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-junior-administrativo-de-servicios-generales-de-lunes-a-viernes-565250-liquidos-comuna-huechuraba-en-santiago-centro-BD8C1C83E569379D61373E686DCF3405"
  },
  {
-  "id": 112,
+  "id": 139,
   "title": "Auxiliar administrativo y operativo - Metro de Santiago",
   "company": "SERVICIOS METROPOLITANOS SPA",
   "location": "R.Metropolitana, Santiago - Providencia, Chile",
@@ -1792,7 +2224,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-auxiliar-administrativo-y-operativo-metro-de-santiago-en-santiago-providencia-03483FE81D364BAE61373E686DCF3405"
  },
  {
-  "id": 113,
+  "id": 140,
   "title": "Tasker – Análisis de Datos y Control de Gestión.",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -1808,7 +2240,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-tasker-analisis-de-datos-y-control-de-gestion-analista-de-datos-operacionales-en-santiago-nunoa-FA39E6BFE7BC390761373E686DCF3405"
  },
  {
-  "id": 114,
+  "id": 141,
   "title": "People Analyst Junior",
   "company": "Dily",
   "location": "R.Metropolitana, Santiago - Las condes, Chile",
@@ -1824,7 +2256,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-people-analyst-junior-en-santiago-las-condes-1BD57F87F4F1ABB761373E686DCF3405"
  },
  {
-  "id": 115,
+  "id": 142,
   "title": "Analista de procesos y Funcional JR",
   "company": "MM ASESORIAS",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -1840,7 +2272,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-procesos-y-funcional-jr-en-santiago-centro-DBA439CEF9D40FFA61373E686DCF3405"
  },
  {
-  "id": 116,
+  "id": 143,
   "title": "Analista de Procesos y Funcional Jr - Presencial",
   "company": "BCTecnología",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -1856,7 +2288,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-procesos-y-funcional-jr-presencial-en-santiago-centro-F9349D2DC3EF727761373E686DCF3405"
  },
  {
-  "id": 117,
+  "id": 144,
   "title": "Analista Control Nacional",
   "company": "Agrosuper",
   "location": "Región de O'Higgins",
@@ -1872,7 +2304,7 @@ window.OFFERS = [
   "url": "https://trabajos.agrosuper.cl/job/LIBERTADOR-GENERAL-BERNARDO-O'-ANALISTA-CONTROL-NACIONAL-U2/1338949162/"
  },
  {
-  "id": 118,
+  "id": 145,
   "title": "Analista Sección Cobranza",
   "company": "Central de Abastecimiento del Sistema Nacional de Servicios de Salud",
   "location": "Ñuñoa, Región Metropolitana de Santiago",
@@ -1888,7 +2320,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145548&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 119,
+  "id": 146,
   "title": "Analista Contable en Estación Central",
   "company": "PeopleGo",
   "location": "Estación Central.",
@@ -1904,7 +2336,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159985-analista-contable-en-estacion-central"
  },
  {
-  "id": 120,
+  "id": 147,
   "title": "Analista de Monitoreo y Briefing: Estación Central",
   "company": "Turbus",
   "location": "R.Metropolitana, Santiago - Estación Central, Chile",
@@ -1920,7 +2352,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-monitoreo-y-briefing-estacion-central-en-santiago-estacion-central-8B1E9A689BDEB2E461373E686DCF3405"
  },
  {
-  "id": 121,
+  "id": 148,
   "title": "Call Center / Seguros Falabella / 12:00 A 18: ...",
   "company": "",
   "location": "",
@@ -1936,7 +2368,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/call-center-seguros-falabella-1200-a-1800-hrs-1118518115.html"
  },
  {
-  "id": 122,
+  "id": 149,
   "title": "Analista de Pricing - Rubro Inmobiliario - diciembre 2026",
   "company": "",
   "location": "",
@@ -1952,7 +2384,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/analista-de-pricing-rubro-inmobiliario-eurocorp-1118693993.html"
  },
  {
-  "id": 123,
+  "id": 150,
   "title": "Ingeniero/a Comercial (sin experiencia)",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -1968,7 +2400,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/ingeniero-a-comercial-sin-experiencia-at-empresa-confidencial-4500292990"
  },
  {
-  "id": 124,
+  "id": 151,
   "title": "Asistente de Marketing y Contenido Digital",
   "company": "LAGOM",
   "location": "",
@@ -1984,7 +2416,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/Dggp1D4ledP/"
  },
  {
-  "id": 125,
+  "id": 152,
   "title": "Administrativo Dirección Regional Libertador Bernardo O´Higgins",
   "company": "Servicio Electoral",
   "location": "Rancagua, Región del Libertador General Bernardo O'Higgins",
@@ -2000,7 +2432,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145504&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 126,
+  "id": 153,
   "title": "Analista de Capacitación y Gestión del Cambio",
   "company": "Kibernum",
   "location": "Las Condes, Santiago",
@@ -2016,7 +2448,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-capacitacion-y-gestion-del-cambio-3945890"
  },
  {
-  "id": 127,
+  "id": 154,
   "title": "Analista de Desarrollo Organizacional",
   "company": "GRUPO ENOVUS",
   "location": "Santiago, RM, CL",
@@ -2032,7 +2464,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-desarrollo-organizacional-3946283"
  },
  {
-  "id": 128,
+  "id": 155,
   "title": "Analista de Finanzas Grupo Shark",
   "company": "Sharkfit",
   "location": "Santiago, RM, CL / Remoto",
@@ -2048,7 +2480,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-finanzas-grupo-shark-3945592"
  },
  {
-  "id": 129,
+  "id": 156,
   "title": "Analista de Inventarios - Recoleta",
   "company": "SM CONSULTING CHILE SPA",
   "location": "Recoleta",
@@ -2064,7 +2496,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-inventarios-recoleta-3946277"
  },
  {
-  "id": 130,
+  "id": 157,
   "title": "Analista de Pricing - Rubro Inmobiliario",
   "company": "GrupoEuro",
   "location": "Santiago, RM, CL",
@@ -2080,7 +2512,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-pricing-rubro-inmobiliario-3946257"
  },
  {
-  "id": 131,
+  "id": 158,
   "title": "Analista de Procesos y Funcional JR. – Proyecto 2027",
   "company": "SoftGroup Servicios Computacionales limitada.",
   "location": "Santiago, RM, CL",
@@ -2096,7 +2528,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-procesos-y-funcional-jr-proyecto-2027-3945829"
  },
  {
-  "id": 132,
+  "id": 159,
   "title": "Analista Desarrollo Inmobiliario",
   "company": "SMU S.A.",
   "location": "Santiago, RM, CL",
@@ -2112,7 +2544,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-desarrollo-inmobiliario-3946253"
  },
  {
-  "id": 133,
+  "id": 160,
   "title": "Analista Desarrollo Organizacional - Reemplazo",
   "company": "Bupa Chile",
   "location": "Santiago, RM, CL",
@@ -2128,7 +2560,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-desarrollo-organizacional-reemplazo-3946090"
  },
  {
-  "id": 134,
+  "id": 161,
   "title": "Analista Revenue Management",
   "company": "Empresa",
   "location": "Santiago, RM, CL",
@@ -2144,7 +2576,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-revenue-management-3945887"
  },
  {
-  "id": 135,
+  "id": 162,
   "title": "Asistente Administrativo",
   "company": "Hiossen Chile Spa",
   "location": "Las Condes, Santiago",
@@ -2160,7 +2592,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3945619"
  },
  {
-  "id": 136,
+  "id": 163,
   "title": "Asistente Administrativo",
   "company": "Fumigaciones San Nicolas",
   "location": "Santiago, RM, CL",
@@ -2176,7 +2608,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-3945842"
  },
  {
-  "id": 137,
+  "id": 164,
   "title": "Asistente Administrativo/a – Clínica en Recoleta (postulación general)",
   "company": "NODO Talentos",
   "location": "Santiago, RM, CL",
@@ -2192,7 +2624,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-clinica-en-recoleta-postulacion-general-3943026"
  },
  {
-  "id": 138,
+  "id": 165,
   "title": "Asistente Administrativo, Atención al cliente y Servicio Técnico",
   "company": "FESTINA GROUP CHILE",
   "location": "Santiago, RM, CL",
@@ -2208,7 +2640,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-atencion-al-cliente-y-servicio-tecnico-3945978"
  },
  {
-  "id": 139,
+  "id": 166,
   "title": "Asistente Administrativo Cobranza Judicial",
   "company": "Confidencial",
   "location": "Santiago, RM, CL",
@@ -2224,7 +2656,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-cobranza-judicial-3945951"
  },
  {
-  "id": 140,
+  "id": 167,
   "title": "Asistente administrativo - Talagante",
   "company": "Distribuidora - e-commerce",
   "location": "Santiago, RM, CL",
@@ -2240,7 +2672,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-talagante-3596203"
  },
  {
-  "id": 141,
+  "id": 168,
   "title": "Coordinador de operaciones Jr.",
   "company": "Empresa confidencial",
   "location": "Santiago, RM, CL",
@@ -2256,7 +2688,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/coordinador-de-operaciones-jr-3945853"
  },
  {
-  "id": 142,
+  "id": 169,
   "title": "Ejecutivo Comercial – Proyectos Fotovoltaicos y Almacenamiento de Energía (BESS)",
   "company": "SolarBess Technology SpA",
   "location": "Santiago, RM, CL",
@@ -2272,7 +2704,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-proyectos-fotovoltaicos-y-almacenamiento-de-energia-bess-3945811"
  },
  {
-  "id": 143,
+  "id": 170,
   "title": "Ejecutivo Comercial Terreno - Clarovtr",
   "company": "SMARTPRO SPA",
   "location": "Concepción, BI, CL / Remoto",
@@ -2288,7 +2720,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-terreno-clarovtr-3945621"
  },
  {
-  "id": 144,
+  "id": 171,
   "title": "Solo 6 cupos – Ejecutivo Comercial",
   "company": "Thermas Internacionasl",
   "location": "Santiago, RM, CL",
@@ -2304,7 +2736,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/solo-6-cupos-ejecutivo-comercial-3871166"
  },
  {
-  "id": 145,
+  "id": 172,
   "title": "Técnico/A Administrativo/A Drogueria Comunal",
   "company": "CORPORACIÓN MUNICIPAL DE DESARROLLO SOCIAL DE NUÑOA",
   "location": "Santiago, RM, CL",
@@ -2320,7 +2752,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/tecnico-a-administrativo-a-drogueria-comunal-3945610"
  },
  {
-  "id": 146,
+  "id": 173,
   "title": "Ejecutiva Comercial, Región Metropolitana (Lunes a Viernes)",
   "company": "RANDSTAD CHILE S.A.",
   "location": "Providencia, Metropolitana de Santiago, CL",
@@ -2336,7 +2768,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159900-ejecutiva-comercial-region-metropolitana-lunes-a-viernes"
  },
  {
-  "id": 147,
+  "id": 174,
   "title": "Trabajos de Planchero en Joque's Burger - Santiago - Ñuñoa",
   "company": "",
   "location": "Santiago, Ñuñoa",
@@ -2352,7 +2784,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-planchero-smash-burger-martes-a-sabado-en-santiago-nunoa-A7C8AD2FE5CC8A2961373E686DCF3405"
  },
  {
-  "id": 148,
+  "id": 175,
   "title": "Asistente de Operaciones y Apoyo Administrativo – Campaña Navidad - Huechuraba",
   "company": "GrupoExpro",
   "location": "R.Metropolitana, Santiago - Huechuraba, Chile",
@@ -2368,7 +2800,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-operaciones-y-apoyo-administrativo-campana-navidad-huechuraba-en-santiago-huechuraba-D12B5F5EF9E9F1ED61373E686DCF3405"
  },
  {
-  "id": 149,
+  "id": 176,
   "title": "Administrativo - diciembre 2026",
   "company": "",
   "location": "",
@@ -2384,7 +2816,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/administrativo-workforce-1118693225.html"
  },
  {
-  "id": 150,
+  "id": 177,
   "title": "Asistente administrativo - Santiago - agosto 2026",
   "company": "",
   "location": "Santiago",
@@ -2400,7 +2832,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/asistente-administrativo-santiago-1118399123.html"
  },
  {
-  "id": 151,
+  "id": 178,
   "title": "Asistente de Coberturas y Gestión Administrativa",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -2416,7 +2848,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-coberturas-y-gestion-administrativa-quilicura-en-santiago-quilicura-15BF6B423080AB5D61373E686DCF3405"
  },
  {
-  "id": 152,
+  "id": 179,
   "title": "Analista Comercial y Marketing",
   "company": "COMERCIAL PERRIER",
   "location": "R.Metropolitana, Santiago - Peñalolén, Chile",
@@ -2432,7 +2864,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-comercial-y-marketing-full-time-en-santiago-penalolen-30F7A6A2614027F861373E686DCF3405"
  },
  {
-  "id": 153,
+  "id": 180,
   "title": "Asistente Servicio a Cliente y Ventas Sodimac Peñalolen/FT",
   "company": "Sodimac",
   "location": "Peñalolén, Metropolitana, Chile",
@@ -2448,7 +2880,7 @@ window.OFFERS = [
   "url": "https://muevete.falabella.com/detalle-oferta/632508/external"
  },
  {
-  "id": 154,
+  "id": 181,
   "title": "Encargado(A) De Gestión De Personal",
   "company": "Centro de Formación Técnica de la Región del Libertador General Bernardo O'Higgins",
   "location": "San Vicente, Región del Libertador General Bernardo O'Higgins",
@@ -2464,7 +2896,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145538&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 155,
+  "id": 182,
   "title": "Administrativo (Reemplazo de Verano)",
   "company": "Universidad de Chile - Hospital Clinico",
   "location": "Independencia, Metropolitana de Santiago, CL",
@@ -2480,7 +2912,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159458-administrativo-reemplazo-de-verano"
  },
  {
-  "id": 156,
+  "id": 183,
   "title": "Analista de Finanzas Reemplazo Licencia Maternal",
   "company": "BancoEstado Express",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -2496,7 +2928,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159469-analista-de-finanzas-reemplazo-licencia-maternal"
  },
  {
-  "id": 157,
+  "id": 184,
   "title": "Analista de Control y Mejoras de Procesos Operativos",
   "company": "BANCOESTADO EXPRESS",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -2512,7 +2944,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159483-analista-de-control-y-mejoras-de-procesos-operativos"
  },
  {
-  "id": 158,
+  "id": 185,
   "title": "Asistente de Finanzas",
   "company": "Escuela de Comercio y Servicios",
   "location": "Providencia, Metropolitana de Santiago, CL",
@@ -2528,7 +2960,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159484-asistente-de-finanzas"
  },
  {
-  "id": 159,
+  "id": 186,
   "title": "Asistente Administrativo (Reemplazo de Vacaciones)",
   "company": "Clínica Dávila y Servicios Médicos S.A",
   "location": "Recoleta, Metropolitana de Santiago, CL",
@@ -2544,7 +2976,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159801-asistente-administrativo-reemplazo-de-vacaciones"
  },
  {
-  "id": 160,
+  "id": 187,
   "title": "Analista Desarrollo Inmobiliario",
   "company": "SMU",
   "location": "Las Condes, Metropolitana de Santiago, CL",
@@ -2560,7 +2992,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159818-analista-desarrollo-inmobiliario"
  },
  {
-  "id": 161,
+  "id": 188,
   "title": "Ejecutivo Comercial",
   "company": "Help Seguros",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -2576,7 +3008,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159833-ejecutivo-comercial"
  },
  {
-  "id": 162,
+  "id": 189,
   "title": "analista de operaciones y cobranzas sector financiero",
   "company": "",
   "location": "",
@@ -2592,7 +3024,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159864-analista-de-operaciones-y-cobranzas-sector-financiero"
  },
  {
-  "id": 163,
+  "id": 190,
   "title": "Coordinador/a Operativo y Logístico - Santiago",
   "company": "",
   "location": "Santiago",
@@ -2608,7 +3040,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/coordinador-a-operativo-y-log%C3%ADstico-at-alto-potencial-4495746287"
  },
  {
-  "id": 164,
+  "id": 191,
   "title": "Coordinador de operaciones Jr. en Empresa Confidencial",
   "company": "",
   "location": "Santiago",
@@ -2624,7 +3056,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/coordinador-de-operaciones-jr-at-empresa-confidencial-4499295703"
  },
  {
-  "id": 165,
+  "id": 192,
   "title": "Analista de Remuneraciones Pre y Post Natal",
   "company": "AFP HABITAT",
   "location": "R.Metropolitana, Santiago - Providencia, Chile",
@@ -2640,7 +3072,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-de-remuneraciones-pre-y-post-natal-en-santiago-providencia-95DA14FAC230478261373E686DCF3405"
  },
  {
-  "id": 166,
+  "id": 193,
   "title": "Asistente administrativa",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -2656,7 +3088,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-administrativa-en-santiago-quilicura-8B8B8DACD586672A61373E686DCF3405"
  },
  {
-  "id": 167,
+  "id": 194,
   "title": "Asistente de Recursos Humanos / Administrativo Junior – Lampa - Conocimiento Buk",
   "company": "Grupo Tawa",
   "location": "R.Metropolitana, Lampa, Chile",
@@ -2672,7 +3104,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-recursos-humanos-administrativo-junior-lampa-conocimiento-buk-en-lampa-81CA7D47F88A7AD661373E686DCF3405"
  },
  {
-  "id": 168,
+  "id": 195,
   "title": "Analista Junior de RRHH Remuneraciones Quilicura $750.000 líquidos",
   "company": "Wall partners Spa",
   "location": "R.Metropolitana, Santiago - Quilicura, Chile",
@@ -2688,7 +3120,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista junior de rrhh remuneraciones quilicura 750000 liquidos-en-santiago-quilicura-5FD528C558CC23B061373E686DCF3405"
  },
  {
-  "id": 169,
+  "id": 196,
   "title": "Asistente Administrativo(a) Central Telefónica",
   "company": "Dirección de Previsión de Carabineros de Chile / Hospital DIPRECA",
   "location": "Las Condes, Región Metropolitana de Santiago",
@@ -2704,7 +3136,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145513&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 170,
+  "id": 197,
   "title": "Referente Técnico de Salud Mental, con énfasis en nivel de especialidad y apoyo en la gestión PRAPS",
   "company": "Servicio de Salud Metropolitano Oriente / Dirección del Servicio de Salud Metropolitano Oriente",
   "location": "Providencia, Región Metropolitana de Santiago",
@@ -2720,7 +3152,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145451&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 171,
+  "id": 198,
   "title": "Coordinador de Proyectos - Santiago",
   "company": "Manpower Chile",
   "location": "R.Metropolitana, Santiago - Vitacura, Chile",
@@ -2736,7 +3168,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-coordinador-de-proyectos-santiago-en-santiago-vitacura-A7649324530A29CE61373E686DCF3405"
  },
  {
-  "id": 172,
+  "id": 199,
   "title": "Asistente de Gestión Normativa.",
   "company": "",
   "location": "Santiago Centro, Región Metropolitana.",
@@ -2752,7 +3184,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-gestion-normativa-santiago-full-time-cupo-fijo-en-santiago-centro-F7AC817418C1B4A161373E686DCF3405"
  },
  {
-  "id": 173,
+  "id": 200,
   "title": "Asistente Administrativo (a) 267167-17 en R&Q Ingeniería",
   "company": "",
   "location": "",
@@ -2768,7 +3200,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/asistente-administrativo-a-267167-17-at-r-q-ingenier%C3%ADa-4495104367?position=49&pageNum=0&refId=EQRtru3yG5uk1ACsqNUPDg%3D%3D&trackingId=7tHPcsQ0T4Tr2pC7ZJ1Rgg%3D%3D"
  },
  {
-  "id": 174,
+  "id": 201,
   "title": "Administrativo/a de Recursos Humanos - Santiago",
   "company": "",
   "location": "Santiago",
@@ -2784,7 +3216,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/administrativo-a-de-recursos-humanos-at-3c-services-s-a-4497816660"
  },
  {
-  "id": 175,
+  "id": 202,
   "title": "Ingeniero de producto trainee (ing. en ejec. mecánica) División transmisiones Santiago",
   "company": "DUCASSE COMERCIAL",
   "location": "R.Metropolitana, Santiago Centro, Chile",
@@ -2800,7 +3232,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-de-producto-trainee-ing-en-ejec-mecanica-division-transmisiones-santiago-en-santiago-centro-D5B878E2D047968061373E686DCF3405"
  },
  {
-  "id": 176,
+  "id": 203,
   "title": "Junior Business Analyst, Accounting Growth Support Team",
   "company": "",
   "location": "",
@@ -2816,7 +3248,7 @@ window.OFFERS = [
   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Junior-Business-Analyst--Accounting-Growth-Support-Team_JR-0111773/apply"
  },
  {
-  "id": 177,
+  "id": 204,
   "title": "Auxiliar Administrativo(a)",
   "company": "",
   "location": "Santiago",
@@ -2832,7 +3264,7 @@ window.OFFERS = [
   "url": "https://www.instagram.com/p/Dgqxb8Qh3rM/"
  },
  {
-  "id": 178,
+  "id": 205,
   "title": "KAM E-commerce & Marketplaces",
   "company": "Mimbral",
   "location": "",
@@ -2848,7 +3280,7 @@ window.OFFERS = [
   "url": "https://www.facebook.com/groups/75822780392/posts/10177655673670393/"
  },
  {
-  "id": 179,
+  "id": 206,
   "title": "Asistente contable",
   "company": "Reclutapro Pandapé",
   "location": "R.Metropolitana, Buin, Chile",
@@ -2864,7 +3296,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-contable-en-buin-1F8D68E4C81FD21561373E686DCF3405"
  },
  {
-  "id": 180,
+  "id": 207,
   "title": "Analista Estudios Financieros",
   "company": "Dirección de Contabilidad y Finanzas / Dirección de Contabilidad y Finanzas, Región Metropolitana de Santiago",
   "location": "Santiago, Región Metropolitana de Santiago",
@@ -2880,7 +3312,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145420&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 181,
+  "id": 208,
   "title": "Analista de Administración y Finanzas",
   "company": "SERVICIOS INTEGRALES",
   "location": "Santiago, RM, CL",
@@ -2896,7 +3328,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-administracion-y-finanzas-3945502"
  },
  {
-  "id": 182,
+  "id": 209,
   "title": "Analista de Ventas",
   "company": "Manantial",
   "location": "Quilicura",
@@ -2912,7 +3344,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/natalia-contreras-s_analista-de-ventas-manantial-quilicura-activity-7533890120941391872-y2F6"
  },
  {
-  "id": 183,
+  "id": 210,
   "title": "Analista del Sistema de Gestión de Calidad Quilicura",
   "company": "Randstad",
   "location": "R.Metropolitana, Santiago - Quilicura, Chile",
@@ -2928,7 +3360,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-del-sistema-de-gestion-de-calidad-quilicura-en-santiago-quilicura-5E4F96CD880FAE2C61373E686DCF3405"
  },
  {
-  "id": 184,
+  "id": 211,
   "title": "Ingeniero Comercial Junior (Recién egresados o poca ...",
   "company": "",
   "location": "",
@@ -2944,7 +3376,7 @@ window.OFFERS = [
   "url": "https://cl.indeed.com/viewjob?jk=f3faeb5803fd94d7"
  },
  {
-  "id": 185,
+  "id": 212,
   "title": "Analista de Administración, Finanzas",
   "company": "",
   "location": "Santiago, Chile",
@@ -2960,7 +3392,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/empleoschileve_empleochile-ofertalaboral-finanzas-activity-7535385148066951168-SP-A"
  },
  {
-  "id": 186,
+  "id": 213,
   "title": "Analista de Administración, Finanzas y Control de Proyectos",
   "company": "",
   "location": "",
@@ -2976,7 +3408,7 @@ window.OFFERS = [
   "url": "https://es.linkedin.com/posts/ra%C3%BAl-alexander-or%C3%B3stegui-z%C3%BA%C3%B1iga-015b85181_ofertalaboral-administraci%C3%B3n-finanzas-activity-7533640593235763200-Yg__"
  },
  {
-  "id": 187,
+  "id": 214,
   "title": "Analista de sostenibilidad en Confidencial - Santiago",
   "company": "",
   "location": "Santiago",
@@ -2992,7 +3424,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/analista-de-sostenibilidad-at-money-inc-4497682976"
  },
  {
-  "id": 188,
+  "id": 215,
   "title": "Asistente de Reclutamiento y Selección, Apoyo 1 mes",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -3008,7 +3440,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-asistente-de-reclutamiento-y-seleccion-apoyo-1-mes-presencialteletrabajo-en-santiago-nunoa-1E2E76B549ADC3E361373E686DCF3405"
  },
  {
-  "id": 189,
+  "id": 216,
   "title": "Ingeniero de Ventas industria y servicios – UPS ...",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -3024,7 +3456,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/ingeniero-de-ventas-industria-y-servicios-%E2%80%93-ups-y-soluciones-de-energ%C3%ADa-cr%C3%ADtica-at-nexvia-smart-hunting-4496181144"
  },
  {
-  "id": 190,
+  "id": 217,
   "title": "Asistente Administrativo(a) de Recursos Humanos para sector sur de Santiago",
   "company": "Tresex Consultores",
   "location": "Santiago, RM, CL",
@@ -3040,7 +3472,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-recursos-humanos-para-sector-sur-de-santiago-3920619"
  },
  {
-  "id": 191,
+  "id": 218,
   "title": "Administrativo",
   "company": "CIBERGESTION",
   "location": "Santiago, RM, CL",
@@ -3056,7 +3488,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-3843490"
  },
  {
-  "id": 192,
+  "id": 219,
   "title": "Administrativo",
   "company": "Isapre Banmedica",
   "location": "Santiago, RM, CL",
@@ -3072,7 +3504,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-3944843"
  },
  {
-  "id": 193,
+  "id": 220,
   "title": "Administrativo/a de Facturación Proyecto en Las Condes",
   "company": "Empresa Servicios para la Minería",
   "location": "Santiago, RM, CL",
@@ -3088,7 +3520,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/administrativo-a-de-facturacion-proyecto-en-las-condes-3944837"
  },
  {
-  "id": 194,
+  "id": 221,
   "title": "Analista De Operaciones Inmobiliarias (Arriendos)",
   "company": "Empresa Confidencial",
   "location": "Santiago, RM, CL",
@@ -3104,7 +3536,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-operaciones-inmobiliarias-arriendos-3944695"
  },
  {
-  "id": 195,
+  "id": 222,
   "title": "Analista de Recaudación y Conciliación de Cuentas - Santiago - Contrato Indefini",
   "company": "Perceptual Consultores Ltda",
   "location": "Santiago, RM, CL",
@@ -3120,7 +3552,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/analista-de-recaudacion-y-conciliacion-de-cuentas-santiago-contrato-indefini-3944927"
  },
  {
-  "id": 196,
+  "id": 223,
   "title": "Asistente Administrativo(a) de Recursos Humanos",
   "company": "Foxer",
   "location": "Santiago, RM, CL",
@@ -3136,7 +3568,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-administrativo-a-de-recursos-humanos-3944997"
  },
  {
-  "id": 197,
+  "id": 224,
   "title": "Asistente Comercial",
   "company": "Laboratorio Clínico",
   "location": "Santiago, RM, CL",
@@ -3152,7 +3584,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-comercial-3909219"
  },
  {
-  "id": 198,
+  "id": 225,
   "title": "Asistente Comercial",
   "company": "Confidencial",
   "location": "Santiago, RM, CL",
@@ -3168,7 +3600,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-comercial-3945133"
  },
  {
-  "id": 199,
+  "id": 226,
   "title": "Asistente Contable",
   "company": "Empresa de productos de limpieza y hogar",
   "location": "Santiago, RM, CL",
@@ -3184,7 +3616,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/asistente-contable-3064611"
  },
  {
-  "id": 200,
+  "id": 227,
   "title": "Coordinador Logístico",
   "company": "Transportes Yañez",
   "location": "Santiago, RM, CL",
@@ -3200,7 +3632,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/coordinador-logistico-part-time-3945044"
  },
  {
-  "id": 201,
+  "id": 228,
   "title": "Ingeniero/a Civil Industrial – Analista Data Science - Santiago",
   "company": "Alto desempeño Consultores",
   "location": "Santiago, RM, CL / Remoto",
@@ -3216,7 +3648,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-civil-industrial-analista-data-science-santiago-3945334"
  },
  {
-  "id": 202,
+  "id": 229,
   "title": "Motorista Administrativo Junior Auxiliar",
   "company": "Motoboy Chile",
   "location": "Santiago, RM, CL",
@@ -3232,7 +3664,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/motorista-administrativo-junior-auxiliar-3944804"
  },
  {
-  "id": 203,
+  "id": 230,
   "title": "Planner Comercial",
   "company": "Confidencial",
   "location": "Santiago, RM, CL",
@@ -3248,7 +3680,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/planner-comercial-3516866"
  },
  {
-  "id": 204,
+  "id": 231,
   "title": "Se Necesita Asistente Administrativo (Facturacion Y Cobranza)",
   "company": "IMPORTADORA NOVA",
   "location": "Santiago, RM, CL",
@@ -3264,7 +3696,7 @@ window.OFFERS = [
   "url": "https://www.chiletrabajos.cl/trabajo/se-necesita-asistente-administrativo-facturacion-y-cobranza-3945212"
  },
  {
-  "id": 205,
+  "id": 232,
   "title": "Reemplazo Vacaciones Administrativo Gestion Pacientes - Gestion Cuentas Medicas",
   "company": "Fundación Arturo López Pérez",
   "location": "Providencia, Metropolitana de Santiago, CL",
@@ -3280,7 +3712,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159252-reemplazo-vacaciones-administrativo-gestion-pacientes-gestion-cuentas-medicas"
  },
  {
-  "id": 206,
+  "id": 233,
   "title": "Ingeniero de Gestión Corporaciones",
   "company": "Gtd Teleductos S.A",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -3296,7 +3728,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6158831-ingeniero-de-gestion-corporaciones"
  },
  {
-  "id": 207,
+  "id": 234,
   "title": "Analista de control de gestión Junior en Grupo Cetep",
   "company": "",
   "location": "",
@@ -3312,7 +3744,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/analista-de-control-de-gesti%C3%B3n-junior-at-grupo-cetep-4498588845"
  },
  {
-  "id": 208,
+  "id": 235,
   "title": "Trabajos en Santiago (Chile)",
   "company": "",
   "location": "Santiago",
@@ -3328,7 +3760,7 @@ window.OFFERS = [
   "url": "https://www.getonbrd.com/jobs/city/santiago"
  },
  {
-  "id": 209,
+  "id": 236,
   "title": "Analista Contable – Lo Barnechea",
   "company": "Burô Temps",
   "location": "R.Metropolitana, Santiago - Lo Barnechea, Chile",
@@ -3344,7 +3776,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-contable-lo-barnechea-en-santiago-lo-barnechea-23B1F8FEB862EABC61373E686DCF3405"
  },
  {
-  "id": 210,
+  "id": 237,
   "title": "Contador(a) Auditor(a) – Lo Barnechea",
   "company": "Burô Temps",
   "location": "R.Metropolitana, Santiago - Lo Barnechea, Chile",
@@ -3360,7 +3792,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-contadora-auditora-lo-barnechea-en-santiago-lo-barnechea-FC1655956BB72E1E61373E686DCF3405"
  },
  {
-  "id": 211,
+  "id": 238,
   "title": "Contador(a) Auditor(a) Junior– Lo Barnechea",
   "company": "Burô Temps",
   "location": "R.Metropolitana, Santiago - Lo Barnechea, Chile",
@@ -3376,7 +3808,7 @@ window.OFFERS = [
   "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-contadora-auditora-junior-lo-barnechea-en-santiago-lo-barnechea-359EEFD19E98F18F61373E686DCF3405"
  },
  {
-  "id": 212,
+  "id": 239,
   "title": "Asistente Servicio al Cliente y Ventas Tienda Melipilla/PT25",
   "company": "Sodimac",
   "location": "Melipilla, Metropolitana, Chile",
@@ -3392,7 +3824,7 @@ window.OFFERS = [
   "url": "https://muevete.falabella.com/detalle-oferta/633443/external"
  },
  {
-  "id": 213,
+  "id": 240,
   "title": "Profesional de Monitoreo y Seguimiento de Procesos y Resultados Educativos",
   "company": "Servicio Local de Educación Pública Los Parques",
   "location": "Quinta Normal, Región Metropolitana de Santiago",
@@ -3408,7 +3840,7 @@ window.OFFERS = [
   "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=136180&c=0&j=0&tipo=convpostularavisoTrabajo"
  },
  {
-  "id": 214,
+  "id": 241,
   "title": "Analista de Gobierno de Datos",
   "company": "Universidad de los Andes",
   "location": "Las Condes, Metropolitana de Santiago, CL",
@@ -3424,7 +3856,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6158447-analista-de-gobierno-de-datos"
  },
  {
-  "id": 215,
+  "id": 242,
   "title": "Analista de Abastecimiento",
   "company": "Clínicas Achs Salud",
   "location": "Providencia, Metropolitana de Santiago, CL",
@@ -3440,7 +3872,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6158996-analista-de-abastecimiento"
  },
  {
-  "id": 216,
+  "id": 243,
   "title": "Analista de Riesgo Operacional",
   "company": "BancoEstado",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -3456,7 +3888,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159092-analista-de-riesgo-operacional"
  },
  {
-  "id": 217,
+  "id": 244,
   "title": "Administrativo Logístico",
   "company": "Automotores Gildemeister SPA.",
   "location": "San Bernardo, Metropolitana de Santiago, CL",
@@ -3472,7 +3904,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159212-administrativo-logistico"
  },
  {
-  "id": 218,
+  "id": 245,
   "title": "Analista de Governance y Control de Crédito",
   "company": "Banco Falabella",
   "location": "Santiago, Metropolitana de Santiago, CL",
@@ -3488,7 +3920,7 @@ window.OFFERS = [
   "url": "https://www.trabajando.cl/trabajo/6159239-analista-de-governance-y-control-de-credito"
  },
  {
-  "id": 219,
+  "id": 246,
   "title": "Analista Contable / Sin experiencia en Global Talent",
   "company": "",
   "location": "Providencia",
@@ -3504,7 +3936,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/analista-contable-sin-experiencia-at-global-talent-4498147584"
  },
  {
-  "id": 220,
+  "id": 247,
   "title": "Practicantes- área Supply Chain en Fluitek - Santiago",
   "company": "",
   "location": "Santiago",
@@ -3520,7 +3952,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/practicantes-%C3%A1rea-supply-chain-at-fluitek-4498804014"
  },
  {
-  "id": 221,
+  "id": 248,
   "title": "Comprador de abastecimiento en Privada — Chile",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -3536,7 +3968,7 @@ window.OFFERS = [
   "url": "https://cl.linkedin.com/jobs/view/comprador-de-abastecimiento-at-privada-4497675273"
  },
  {
-  "id": 222,
+  "id": 249,
   "title": "Administrativo/a - diciembre 2026",
   "company": "",
   "location": "Santiago, Metropolitana",
@@ -3552,7 +3984,7 @@ window.OFFERS = [
   "url": "https://www.laborum.cl/empleos/administrativo-a-autoescuela-green-1118686926.html"
  },
  {
-  "id": 223,
+  "id": 250,
   "title": "Asistente Administrativo - diciembre 2026",
   "company": "",
   "location": "Santiago",
@@ -3566,437 +3998,5 @@ window.OFFERS = [
   "match": 75,
   "excerpt": "Bolsa de empleoAdministración, Contabilidad y FinanzasAdministraciónRegión VIRancaguaPresencialAsistente Administrativo Santiago de Chile, Región",
   "url": "https://www.laborum.cl/empleos/asistente-administrativo-constructora-cym-1118683805.html"
- },
- {
-  "id": 224,
-  "title": "Trabajos de Analista Control de Gestión y Costos - Santiago",
-  "company": "",
-  "location": "-Santiago, Providencia.",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "Computrabajo",
-  "seniority": "junior",
-  "years": 1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 71,
-  "excerpt": "Analista Control de Gestión y Costos - Región Metropolitana Importante empresa del sector - Santiago - Providencia, R.Metropolitana Ocultaste esta oferta, pulsa Recuperar ofer…",
-  "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-analista-control-de-gestion-y-costos-region-metropolitana-en-santiago-providencia-8bf67944d51d80cd61373e686dcf3405"
- },
- {
-  "id": 225,
-  "title": "Procurador Junior Administrativo - Sector Inmobiliario",
-  "company": "AFIANZA",
-  "location": "R.Metropolitana, Santiago - Las condes, Chile",
-  "region": "RM",
-  "area": "Administración",
-  "source": "Computrabajo",
-  "seniority": "junior",
-  "years": 1,
-  "deadline": "2027-02-05",
-  "date": "2026-12-07",
-  "match": 78,
-  "excerpt": "AFIANZA: En Grupo Afianza, empresa del rubro inmobiliario, nos encontramos en búsqueda de un Procurador / Junior Administrativo para integrarse a nuestro equipo y apoyar la gestión de trámites bancarios, notariales y administrati…",
-  "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-procurador-junior-administrativo-sector-inmobiliario-en-santiago-las-condes-E32871B6CD5DE05C61373E686DCF3405"
- },
- {
-  "id": 226,
-  "title": "Administrativo Remuneraciones (Apoyo)",
-  "company": "Pacific Nut",
-  "location": "San Bernardo, Metropolitana de Santiago, CL",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "trabajando.cl",
-  "seniority": "junior",
-  "years": 1,
-  "deadline": "2027-01-09",
-  "date": "2026-12-07",
-  "match": 78,
-  "excerpt": "Pacific Nut: Objetivo del Cargo: Brindar soporte operativo y administrativo en el área de personas y administración de la empresa, asegurando el control riguroso de asistencia, la correcta gestión de turnos y el procesamiento oportun…",
-  "url": "https://www.trabajando.cl/trabajo/6148055-administrativo-remuneraciones-apoyo"
- },
- {
-  "id": 227,
-  "title": "Analista Jr. Gestión Integral de Riesgo (GIR)",
-  "company": "AVLA SEGUROS DE CREDITO Y GARANTIA S.A.",
-  "location": "Las Condes, Metropolitana de Santiago, CL",
-  "region": "RM",
-  "area": "Control de Gestión",
-  "source": "trabajando.cl",
-  "seniority": "junior",
-  "years": 1,
-  "deadline": "2027-01-06",
-  "date": "2026-12-07",
-  "match": 78,
-  "excerpt": "AVLA SEGUROS DE CREDITO Y GARANTIA S.A.: ¡Buscamos Analista Gestión Integral de Riesgo (GIR)! 🚀 En Avla somos una compañía latinoamericana de seguros y soluciones financieras, especialistas en seguros de garantía, crédito y financiamiento, y operamos en…",
-  "url": "https://www.trabajando.cl/trabajo/6158985-analista-jr-gestion-integral-de-riesgo-gir"
- },
- {
-  "id": 228,
-  "title": "Asistente Logístico - Gestión De Inventarios (Presencial)",
-  "company": "Abbott",
-  "location": "Santiago",
-  "region": "RM",
-  "area": "Control de Gestión",
-  "source": "Career",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 70,
-  "excerpt": "Oferta laboral para el cargo de Asistente Logístico - Gestión De Inventarios en modalidad presencial en Santiago.",
-  "url": "https://www.jobleads.com/cl/job/asistente-logistico-gestion-de-inventarios-presencial--santiago--ed29c59a8e15b11c37d8090e65f83db5c"
- },
- {
-  "id": 229,
-  "title": "Ingeniero Comercial Junior (Recién egresados o poca experiencia) - Producción / Químicos industriales",
-  "company": "KPGroup",
-  "location": "R.Metropolitana, Santiago - Quilicura, Chile",
-  "region": "RM",
-  "area": "Comercial",
-  "source": "Computrabajo",
-  "seniority": "junior",
-  "years": 0,
-  "deadline": "2027-02-05",
-  "date": "2026-12-07",
-  "match": 99,
-  "excerpt": "KPGroup: ¡Ing. Comercial Junior para cargo de Asistente Comercial | Planta de Producción Productos Químicos ¿Eres recién egresado/titulado de Ingeniería Comercial y buscas experiencia en área administrativa de ventas? ¡Esta es tu…",
-  "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ingeniero-comercial-junior-recien-egresados-o-poca-experiencia-produccion-quimicos-industriales-en-santiago-quilicura-1BDF7ADF98E6246861373E686DCF3405"
- },
- {
-  "id": 230,
-  "title": "Contador(a) Auditor(a)",
-  "company": "Instituto Nacional de Hidráulica",
-  "location": "Peñaflor, Región Metropolitana de Santiago",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "Empleos Públicos",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "2026-12-16",
-  "date": "2026-12-07",
-  "match": 61,
-  "excerpt": "Vacantes/Requisitos Condiciones Horario de Trabajo flexible Lunes a viernes el ingreso es entre las 08:00 y las 09:30 horas. De lunes a jueves la salida es entre las 17:00 y las 18:30 horas, los viernes la salida es entr…",
-  "url": "https://www.empleospublicos.cl/pub/convocatorias/convpostularavisoTrabajo.aspx?i=145466&c=0&j=0&tipo=convpostularavisoTrabajo"
- },
- {
-  "id": 231,
-  "title": "Analista de Informes Normativos importante AFP comuna las Condes.",
-  "company": "Esencial Staff.",
-  "location": "Santiago, RM, CL / Remoto",
-  "region": "Remoto",
-  "area": "Otras",
-  "source": "ChileTrabajos",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "2027-02-19",
-  "date": "2026-12-07",
-  "match": 75,
-  "excerpt": "Esencial Staff.: En Esencial Staff nos encontramos en búsqueda de un Analista de Informes Normativos, para nuestro cliente importante AFP ubicada en la comuna de las Condes. Funciones Principales. -Generar, revisar y validar los informes…",
-  "url": "https://www.chiletrabajos.cl/trabajo/analista-de-informes-normativos-importante-afp-comuna-las-condes-3944632"
- },
- {
-  "id": 232,
-  "title": "Cajero Administrativo",
-  "company": "Restaurante 9",
-  "location": "Vitacura",
-  "region": "RM",
-  "area": "Administración",
-  "source": "ChileTrabajos",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "2027-02-19",
-  "date": "2026-12-07",
-  "match": 61,
-  "excerpt": "Restaurante 9: ¡BUSCAMOS CAJERO ADMINISTRATIVO PART TIME! Restaurante busca incorporar a su equipo una persona responsable, organizada y proactiva, con capacidad para gestionar caja y apoyar la supervisión operativa del local. Jornada:…",
-  "url": "https://www.chiletrabajos.cl/trabajo/cajero-administrativo-part-time-3944652"
- },
- {
-  "id": 233,
-  "title": "Ejecutivo Comercial (Ventas) De Servicios Legales",
-  "company": "PLAbogados",
-  "location": "Santiago, RM, CL / Remoto",
-  "region": "Remoto",
-  "area": "Comercial",
-  "source": "ChileTrabajos",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "2027-02-19",
-  "date": "2026-12-07",
-  "match": 73,
-  "excerpt": "PLAbogados: Descripción de la Empresa: Somos un Estudio Jurídico especializado en accidentes de tránsito, con amplia experiencia en la defensa y representación de víctimas en todo Chile. Nuestro propósito es brindar asesoría legal d…",
-  "url": "https://www.chiletrabajos.cl/trabajo/ejecutivo-comercial-ventas-de-servicios-legales-3719410"
- },
- {
-  "id": 234,
-  "title": "Asistente de remuneraciones - Las Condes, Región ...",
-  "company": "",
-  "location": "Las Condes",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "Indeed",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 54,
-  "excerpt": "Nos encontramos en búsqueda de un/a Asistente de Remuneraciones que se integre a nuestro equipo, brindando apoyo en la ejecución y gestión de los procesos",
-  "url": "https://cl.indeed.com/viewjob?jk=565565812d6e0fde"
- },
- {
-  "id": 235,
-  "title": "Asistente de Recursos Humanos - Contrataciones",
-  "company": "",
-  "location": "Metropolitana, Providencia",
-  "region": "RM",
-  "area": "Personas",
-  "source": "Indeed",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 54,
-  "excerpt": "· Metropolitana, Providencia · Jornada Completa · 1 vacante · Código: 2026-163390",
-  "url": "https://cl.indeed.com/viewjob?jk=5d9a1b1686aeccac"
- },
- {
-  "id": 236,
-  "title": "Asistente Administrativa",
-  "company": "acciontalentos",
-  "location": "Canabacoa, Santiago",
-  "region": "RM",
-  "area": "Administración",
-  "source": "Instagram",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 58,
-  "excerpt": "Búsqueda de  para empresa ubicada en Canabacoa, Santiago, publicada por Acción Talentos.",
-  "url": "https://www.instagram.com/p/DgXyJvGH7uB/"
- },
- {
-  "id": 237,
-  "title": "Administrativo contable en Confidential - Santiago",
-  "company": "",
-  "location": "Santiago",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "LinkedIn",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 87,
-  "excerpt": "Asistente de Contabilidad Junior. Inmobiliaria BAKER. Gran Santiago, Región Analista de Cuentas por Pagar. Acalis Latam. Gran Santiago, Región",
-  "url": "https://cl.linkedin.com/jobs/view/administrativo-contable-at-confidential-4486882664?refId=xOCLYnLmQDZhjK1FXAEPPg%3D%3D&trackingId=LeQe4YgYFlyfPcf47XDQ2g%3D%3D"
- },
- {
-  "id": 238,
-  "title": "administrativo excel bases de datos - Santiago",
-  "company": "",
-  "location": "Santiago",
-  "region": "RM",
-  "area": "Control de Gestión",
-  "source": "LinkedIn",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 66,
-  "excerpt": "Analista Administrativo/a. Air Products. Cerrillos, Región Metropolitana de Analista de Gestión Junior - Santiago. Vantaz Group. Gran Santiago, Región",
-  "url": "https://cl.linkedin.com/jobs/view/administrativo-excel-bases-de-datos-at-servicios-postales-nacionales-4-72-4497064492"
- },
- {
-  "id": 239,
-  "title": "Analista Administrativo",
-  "company": "DROGUERIA PHARMAVID",
-  "location": "",
-  "region": "Sin indicar",
-  "area": "Administración",
-  "source": "Facebook",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 58,
-  "excerpt": "Droguería Pharmavid busca un  para sumarse a su equipo en el sector farmacéutico.",
-  "url": "https://www.facebook.com/groups/231990277360554/posts/2252280571998171/"
- },
- {
-  "id": 240,
-  "title": "Junior Administrativo",
-  "company": "",
-  "location": "Quilicura",
-  "region": "RM",
-  "area": "Administración",
-  "source": "Facebook",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-07",
-  "match": 66,
-  "excerpt": "Empresa del rubro industrial busca  para la comuna de Quilicura.",
-  "url": "https://www.facebook.com/groups/497953571331668/posts/1899226504537694/"
- },
- {
-  "id": 241,
-  "title": "Ejecutivo comercial Clinica / Retail / Terreno - Comisiones sin tope",
-  "company": "GrupoExpro",
-  "location": "R.Metropolitana, Santiago - Las condes, Chile",
-  "region": "RM",
-  "area": "Comercial",
-  "source": "Computrabajo",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "2027-02-04",
-  "date": "2026-12-07",
-  "match": 61,
-  "excerpt": "GrupoExpro: ¡ÚNETE A NUESTRO EQUIPO COMERCIAL! Buscamos Ejecutivos(as) de Ventas Presenciales · Buscamos personas con actitud comercial, orientación al cliente y ganas de desarrollarse en ventas para desempeñarse en distintos puntos…",
-  "url": "https://cl.computrabajo.com/ofertas-de-trabajo/oferta-de-trabajo-de-ejecutivo-comercial-clinica-retail-terreno-comisiones-sin-tope-en-santiago-las-condes-2B0984BEC55B401261373E686DCF3405"
- },
- {
-  "id": 242,
-  "title": "Asistente Administrativa",
-  "company": "Ortega Lebrón Interprices SRL",
-  "location": "",
-  "region": "Sin indicar",
-  "area": "Administración",
-  "source": "Instagram",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-06",
-  "match": 70,
-  "excerpt": "Ortega Lebrón Interprices SRL busca  para brindar apoyo a los diferentes departamentos y ofrece beneficios.",
-  "url": "https://www.instagram.com/p/DgiFU0-n5Wy/"
- },
- {
-  "id": 243,
-  "title": "Profesional",
-  "company": "FCFM",
-  "location": "Santiago, Metropolitana, Chile",
-  "region": "RM",
-  "area": "Otras",
-  "source": "Facebook",
-  "seniority": "junior",
-  "years": 0,
-  "deadline": "",
-  "date": "2026-12-06",
-  "match": 96,
-  "excerpt": "FCFM busca Ingeniero Comercial, Administrador Público o afín (recién egresado o con 1 año de experiencia) en Santiago, con renta bruta de $1.600.000 CLP.",
-  "url": "https://www.facebook.com/groups/1212962610401780/posts/1721621706202532/"
- },
- {
-  "id": 244,
-  "title": "Ingeniero Comercial (Región Metropolitana)",
-  "company": "",
-  "location": "Metropolitana, Región Metropolitana",
-  "region": "RM",
-  "area": "Comercial",
-  "source": "Laborum",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-06",
-  "match": 75,
-  "excerpt": "",
-  "url": "https://www.laborum.cl/empleos/ingeniero-comercial-region-metropolitana-randstad-servicios-ltda-1118687160.html"
- },
- {
-  "id": 245,
-  "title": "Ingeniero(a) comercial junior - desarrollo del área comercial B2B",
-  "company": "Electroinsumos",
-  "location": "Santiago, RM, CL",
-  "region": "RM",
-  "area": "Comercial",
-  "source": "ChileTrabajos",
-  "seniority": "junior",
-  "years": -1,
-  "deadline": "2027-02-17",
-  "date": "2026-12-06",
-  "match": 73,
-  "excerpt": "Electroinsumos: Electroinsumos es una empresa chilena que abastece a integradores eléctricos y tableristas: gabinetes y tableros, barras de cobre, cables, rótulos y señalética industrial. Tenemos más de 400 empresas clientes y estamos e…",
-  "url": "https://www.chiletrabajos.cl/trabajo/ingeniero-a-comercial-junior-desarrollo-del-area-comercial-b2b-3944348"
- },
- {
-  "id": 246,
-  "title": "Relator(a)",
-  "company": "",
-  "location": "Santiago Centro",
-  "region": "RM",
-  "area": "Otras",
-  "source": "Facebook",
-  "seniority": "junior",
-  "years": 0,
-  "deadline": "",
-  "date": "2026-12-06",
-  "match": 92,
-  "excerpt": "Consultora ubicada en Santiago Centro busca  con formación en Contador General y/o Auditor, sin experiencia previa exigida.",
-  "url": "https://www.facebook.com/groups/724082568372617/posts/2318041758976682/"
- },
- {
-  "id": 247,
-  "title": "Ingeniería Comercial / Negocios (Tech & Innovación) en ...",
-  "company": "",
-  "location": "",
-  "region": "Sin indicar",
-  "area": "Comercial",
-  "source": "LinkedIn",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-06",
-  "match": 75,
-  "excerpt": "Estudiante desde 4° año de Ingeniería Comercial, Ingeniería Civil Industrial o carrera afín Recibe notificaciones sobre nuevos empleos de Ingeniero comercial",
-  "url": "https://cl.linkedin.com/jobs/view/pr%C3%A1ctica-profesional-%E2%80%93-ingenier%C3%ADa-comercial-negocios-tech-innovaci%C3%B3n-at-forcast-4498249128"
- },
- {
-  "id": 248,
-  "title": "Varios Cargos (Maestro Ayudante / Contabilidad, Ingeniería Comercial o Adm.)",
-  "company": "LIMCHILE",
-  "location": "Chile",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "Facebook",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-06",
-  "match": 79,
-  "excerpt": "Limchile ofrece vacantes laborales que incluyen Maestro Ayudante y perfiles con título en Contabilidad, Ingeniería Comercial o Administración.",
-  "url": "https://www.facebook.com/groups/1212962610401780/posts/1722232112808158/"
- },
- {
-  "id": 249,
-  "title": "Analista de Planificación Financiera",
-  "company": "",
-  "location": "Santiago, Región Metropolitana",
-  "region": "RM",
-  "area": "Finanzas",
-  "source": "Instagram",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-05",
-  "match": 75,
-  "excerpt": "Búsqueda laboral para  en Santiago, Región Metropolitana, dirigida a profesionales de Ingeniería Comercial o Civil.",
-  "url": "https://www.instagram.com/p/DgXeBRevcUm/"
- },
- {
-  "id": 250,
-  "title": "ANALISTA DE REMUNERACIONES Y ADMINISTRACIÓN",
-  "company": "",
-  "location": "",
-  "region": "Sin indicar",
-  "area": "Finanzas",
-  "source": "Facebook",
-  "seniority": "no_indicado",
-  "years": -1,
-  "deadline": "",
-  "date": "2026-12-05",
-  "match": 75,
-  "excerpt": "Búsqueda de Analista de Remuneraciones y Administración. Exige título profesional en Ingeniería Comercial, Administración de Empresas o RR.HH.",
-  "url": "https://www.facebook.com/groups/1212962610401780/posts/1721622492869120/"
  }
 ];
